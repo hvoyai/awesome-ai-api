@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T04:10:24.933Z",
+  "currency": "USD",
+  "perTokens": 1000000,
+  "region": "intl",
+  "models": [
+    {
+      "modelId": "claude-opus-5-5",
+      "name": "Opus 5.5",
+      "provider": "anthropic",
+      "officialInputPriceUSD": 4,
+      "officialOutputPriceUSD": 20,
+      "tiers": [],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "anthropic",
+      "sourceModelId": "claude-opus-5-5",
+      "syncedAt": "2026-10-04T14:55:10.144Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "provider": "openai",
+      "officialInputPriceUSD": 8,
+      "officialOutputPriceUSD": 40,
+      "tiers": [
+        {
+          "minContextTokens": 272000,
+          "officialInputPriceUSD": 16,
+          "officialOutputPriceUSD": 60
+        }
+      ],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "openai",
+      "sourceModelId": "gpt-6.2-astra",
+      "syncedAt": "2026-11-17T18:13:06.294Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "provider": "openai",
+      "officialInputPriceUSD": 10,
+      "officialOutputPriceUSD": 50,
+      "tiers": [
+        {
+          "minContextTokens": 272000,
+          "officialInputPriceUSD": 20,
+          "officialOutputPriceUSD": 75
+        }
+      ],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "openai",
+      "sourceModelId": "gpt-6-astra",
+      "syncedAt": "2026-10-04T14:55:12.901Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "provider": "openai",
+      "officialInputPriceUSD": 2,
+      "officialOutputPriceUSD": 10,
+      "tiers": [
+        {
+          "minContextTokens": 272000,
+          "officialInputPriceUSD": 4,
+          "officialOutputPriceUSD": 15
+        }
+      ],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "openai",
+      "sourceModelId": "gpt-6.2-sol",
+      "syncedAt": "2026-11-17T18:13:06.401Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "gpt-6.1-sol",
+      "name": "GPT 6.1 Sol",
+      "provider": "openai",
+      "officialInputPriceUSD": 2,
+      "officialOutputPriceUSD": 10,
+      "tiers": [
+        {
+          "minContextTokens": 272000,
+          "officialInputPriceUSD": 4,
+          "officialOutputPriceUSD": 15
+        }
+      ],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "openai",
+      "sourceModelId": "gpt-6.1-sol",
+      "syncedAt": "2026-10-04T14:55:12.879Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "provider": "deepseek",
+      "officialInputPriceUSD": 0.15,
+      "officialOutputPriceUSD": 0.6,
+      "tiers": [],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "deepseek",
+      "sourceModelId": "deepseek-v4-flash-vision-exp",
+      "syncedAt": "2026-10-04T14:55:10.485Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "gpt-6-sol",
+      "name": "GPT 6 Sol",
+      "provider": "openai",
+      "officialInputPriceUSD": 2,
+      "officialOutputPriceUSD": 10,
+      "tiers": [
+        {
+          "minContextTokens": 272000,
+          "officialInputPriceUSD": 4,
+          "officialOutputPriceUSD": 15
+        }
+      ],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "openai",
+      "sourceModelId": "gpt-6-sol",
+      "syncedAt": "2026-10-04T14:55:13.137Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "provider": "Google",
+      "officialInputPriceUSD": 4,
+      "officialOutputPriceUSD": 20,
+      "tiers": [],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "google",
+      "sourceModelId": "gemini-4-carbon",
+      "syncedAt": "2026-12-01T17:13:07.189Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "provider": "Google",
+      "officialInputPriceUSD": 3,
+      "officialOutputPriceUSD": 15,
+      "tiers": [],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "google",
+      "sourceModelId": "gemini-4-neon",
+      "syncedAt": "2026-11-18T22:13:06.183Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "gpt-6.1-terra",
+      "name": "GPT-6.1 Terra",
+      "provider": "openai",
+      "officialInputPriceUSD": 1,
+      "officialOutputPriceUSD": 5,
+      "tiers": [
+        {
+          "minContextTokens": 272000,
+          "officialInputPriceUSD": 2,
+          "officialOutputPriceUSD": 7.5
+        }
+      ],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "openai",
+      "sourceModelId": "gpt-6.1-terra",
+      "syncedAt": "2026-10-26T19:13:04.834Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "gpt-image-2",
+      "name": "GPT Image 2",
+      "provider": "openai",
+      "officialInputPriceUSD": 5,
+      "officialOutputPriceUSD": 30,
+      "tiers": [],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "openai",
+      "sourceModelId": "gpt-image-2",
+      "syncedAt": "2026-10-04T14:55:12.780Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "claude-fable-5-2",
+      "name": "Fable 5.2",
+      "provider": "anthropic",
+      "officialInputPriceUSD": 8,
+      "officialOutputPriceUSD": 40,
+      "tiers": [],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "anthropic",
+      "sourceModelId": "claude-fable-5-2",
+      "syncedAt": "2026-11-09T20:13:05.717Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "claude-sonnet-5-5",
+      "name": "Sonnet 5.5",
+      "provider": "anthropic",
+      "officialInputPriceUSD": 2,
+      "officialOutputPriceUSD": 10,
+      "tiers": [],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "anthropic",
+      "sourceModelId": "claude-sonnet-5-5",
+      "syncedAt": "2026-10-07T23:13:03.666Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "grok-4.7",
+      "name": "Grok 4.7",
+      "provider": "xai",
+      "officialInputPriceUSD": 2,
+      "officialOutputPriceUSD": 6,
+      "tiers": [
+        {
+          "minContextTokens": 200000,
+          "officialInputPriceUSD": 4,
+          "officialOutputPriceUSD": 12
+        }
+      ],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "xai",
+      "sourceModelId": "grok-4.7",
+      "syncedAt": "2026-10-04T14:55:11.721Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "glm-5.3-flash",
+      "name": "GLM 5.3 Flash",
+      "provider": "zhipu",
+      "officialInputPriceUSD": 0.15,
+      "officialOutputPriceUSD": 0.5,
+      "tiers": [],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "zai",
+      "sourceModelId": "glm-5.3-flash",
+      "syncedAt": "2026-10-04T14:55:12.275Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "kimi-k3",
+      "name": "Kimi K3",
+      "provider": "moonshot",
+      "officialInputPriceUSD": 3,
+      "officialOutputPriceUSD": 15,
+      "tiers": [],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "moonshotai",
+      "sourceModelId": "kimi-k3",
+      "syncedAt": "2026-10-07T16:13:04.397Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "glm-5.3",
+      "name": "GLM 5.3",
+      "provider": "zhipu",
+      "officialInputPriceUSD": 1.4,
+      "officialOutputPriceUSD": 4.4,
+      "tiers": [],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "zai",
+      "sourceModelId": "glm-5.3",
+      "syncedAt": "2026-10-04T14:55:12.429Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "claude-opus-4-6",
+      "name": "Claude Opus 4.6",
+      "provider": "anthropic",
+      "officialInputPriceUSD": 5,
+      "officialOutputPriceUSD": 25,
+      "tiers": [],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "anthropic",
+      "sourceModelId": "claude-opus-4-6",
+      "syncedAt": "2026-10-04T14:55:10.274Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "claude-opus-4-7",
+      "name": "Claude Opus 4.7",
+      "provider": "anthropic",
+      "officialInputPriceUSD": 5,
+      "officialOutputPriceUSD": 25,
+      "tiers": [],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "anthropic",
+      "sourceModelId": "claude-opus-4-7",
+      "syncedAt": "2026-10-04T14:55:10.340Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "claude-opus-4-8",
+      "name": "Claude Opus 4.8",
+      "provider": "anthropic",
+      "officialInputPriceUSD": 5,
+      "officialOutputPriceUSD": 25,
+      "tiers": [],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "anthropic",
+      "sourceModelId": "claude-opus-4-8",
+      "syncedAt": "2026-10-04T14:55:10.233Z",
+      "verifiedAt": null
+    }
+  ]
+}
