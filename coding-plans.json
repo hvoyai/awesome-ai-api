@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T00:10:04.117Z",
+  "generatedAt": "2026-12-12T00:10:04.995Z",
   "enabled": true,
   "plans": [
     {
@@ -1122,6 +1122,7 @@
         "DeepSeek V4 Pro",
         "Qwen3.8 Max",
         "Qwen3.8 Flash",
+        "GLM-5.4",
         "Qwen4 Max",
         "GLM-5.3",
         "DeepSeek V4.1 Flash",
@@ -1139,7 +1140,7 @@
       "tierFamily": "lite",
       "audienceType": "personal",
       "status": "on_sale",
-      "statusNote": "On sale. New accounts that have never bought the personal plan pay ¥19.5/month until 2026-11-30 23:59:59 Beijing time. The regular price remains ¥39/month.",
+      "statusNote": "Personal plan, on sale. The new-user price is ¥19.5/month until 2027-01-01 00:00:00 UTC+8, only for accounts that have never bought the personal plan. The list price remains ¥39/month.",
       "region": null,
       "prices": [
         {
@@ -1276,6 +1277,13 @@
           "catalogSlug": "qwen3-8-flash"
         },
         {
+          "key": "glm-5.4",
+          "name": "GLM-5.4",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-4"
+        },
+        {
           "key": "qwen4-max",
           "name": "Qwen4 Max",
           "vendorKey": "alibaba",
@@ -1320,7 +1328,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/aliyun_bailian/token_plan/",
       "sourceUrl": "https://www.aliyun.com/benefit/scene/tokenplan",
-      "lastVerifiedAt": "2026-11-19T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "aliyun_bailian/token_plan/essential",
@@ -1339,12 +1347,25 @@
         }
       ],
       "modelsCovered": [
+        "GLM-5.4",
         "Qwen4 Max",
-        "GLM-5.3",
+        "Qwen3.8 Max",
+        "Qwen3.8 Flash",
+        "Qwen3.7 Max",
+        "Qwen3.7 Plus",
+        "Qwen3.6 Flash",
+        "DeepSeek V4 Pro",
+        "DeepSeek V4 Pro 0813",
+        "DeepSeek V4 Flash 0731",
         "DeepSeek V4.1 Flash",
         "DeepSeek V4.1 Flash 1017",
-        "DeepSeek V4 Pro 0813",
-        "DeepSeek V4 Flash 0731"
+        "GLM-5.2",
+        "GLM-5.3",
+        "Wan 2.7 Image",
+        "Wan 2.7 Image Pro",
+        "HappyHorse 1.1 I2V",
+        "HappyHorse 1.1 T2V",
+        "HappyHorse 1.1 R2V"
       ],
       "sellerKey": "aliyun_bailian",
       "sellerName": "Alibaba Cloud Model Studio",
@@ -1356,7 +1377,7 @@
       "tierFamily": "other",
       "audienceType": "personal",
       "status": "on_sale",
-      "statusNote": "On sale. New accounts that have never bought the personal plan pay ¥39.5/month until 2026-11-30 23:59:59 Beijing time.",
+      "statusNote": "Personal plan, on sale. The new-user price is ¥39.5/month until 2027-01-01 00:00:00 UTC+8, only for accounts that have never bought the personal plan. The list price remains ¥79/month.",
       "region": null,
       "prices": [
         {
@@ -1391,6 +1412,13 @@
       "agentConcurrencyMax": 3,
       "models": [
         {
+          "key": "glm-5.4",
+          "name": "GLM-5.4",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-4"
+        },
+        {
           "key": "qwen4-max",
           "name": "Qwen4 Max",
           "vendorKey": "alibaba",
@@ -1398,11 +1426,60 @@
           "catalogSlug": "qwen4-max"
         },
         {
-          "key": "glm-5.3",
-          "name": "GLM-5.3",
-          "vendorKey": "zhipu",
-          "vendorName": "Zhipu AI",
-          "catalogSlug": "glm-5-3"
+          "key": "qwen3.8-max",
+          "name": "Qwen3.8 Max",
+          "vendorKey": "alibaba",
+          "vendorName": "Alibaba",
+          "catalogSlug": "qwen3-8-max"
+        },
+        {
+          "key": "qwen3.8-flash",
+          "name": "Qwen3.8 Flash",
+          "vendorKey": "alibaba",
+          "vendorName": "Alibaba",
+          "catalogSlug": "qwen3-8-flash"
+        },
+        {
+          "key": "qwen3.7-max",
+          "name": "Qwen3.7 Max",
+          "vendorKey": "alibaba",
+          "vendorName": "Alibaba",
+          "catalogSlug": "qwen3.7-max"
+        },
+        {
+          "key": "qwen3.7-plus",
+          "name": "Qwen3.7 Plus",
+          "vendorKey": "alibaba",
+          "vendorName": "Alibaba",
+          "catalogSlug": "qwen3-7-plus"
+        },
+        {
+          "key": "qwen3.6-flash",
+          "name": "Qwen3.6 Flash",
+          "vendorKey": "alibaba",
+          "vendorName": "Alibaba",
+          "catalogSlug": null
+        },
+        {
+          "key": "deepseek-v4-pro",
+          "name": "DeepSeek V4 Pro",
+          "vendorKey": "deepseek",
+          "vendorName": "DeepSeek",
+          "catalogSlug": "deepseek-v4-pro"
+        },
+        {
+          "key": "deepseek-v4-pro-0813",
+          "name": "DeepSeek V4 Pro 0813",
+          "vendorKey": "deepseek",
+          "vendorName": "DeepSeek",
+          "catalogSlug": "deepseek-v4-pro-0813"
+        },
+        {
+          "key": "deepseek-v4-flash-0731",
+          "name": "DeepSeek V4 Flash 0731",
+          "vendorKey": "deepseek",
+          "vendorName": "DeepSeek",
+          "catalogSlug": "deepseek-v4-flash-0731"
         },
         {
           "key": "deepseek-v4.1-flash",
@@ -1419,23 +1496,58 @@
           "catalogSlug": "deepseek-v4-1-flash-1017"
         },
         {
-          "key": "deepseek-v4-pro-0813",
-          "name": "DeepSeek V4 Pro 0813",
-          "vendorKey": "deepseek",
-          "vendorName": "DeepSeek",
-          "catalogSlug": "deepseek-v4-pro-0813"
+          "key": "glm-5.2",
+          "name": "GLM-5.2",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-2"
         },
         {
-          "key": "deepseek-v4-flash-0731",
-          "name": "DeepSeek V4 Flash 0731",
-          "vendorKey": "deepseek",
-          "vendorName": "DeepSeek",
-          "catalogSlug": "deepseek-v4-flash-0731"
+          "key": "glm-5.3",
+          "name": "GLM-5.3",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-3"
+        },
+        {
+          "key": "wan2.7-image",
+          "name": "Wan 2.7 Image",
+          "vendorKey": "alibaba",
+          "vendorName": "Alibaba",
+          "catalogSlug": null
+        },
+        {
+          "key": "wan2.7-image-pro",
+          "name": "Wan 2.7 Image Pro",
+          "vendorKey": "alibaba",
+          "vendorName": "Alibaba",
+          "catalogSlug": null
+        },
+        {
+          "key": "happyhorse-1.1-i2v",
+          "name": "HappyHorse 1.1 I2V",
+          "vendorKey": "alibaba",
+          "vendorName": "Alibaba",
+          "catalogSlug": null
+        },
+        {
+          "key": "happyhorse-1.1-t2v",
+          "name": "HappyHorse 1.1 T2V",
+          "vendorKey": "alibaba",
+          "vendorName": "Alibaba",
+          "catalogSlug": null
+        },
+        {
+          "key": "happyhorse-1.1-r2v",
+          "name": "HappyHorse 1.1 R2V",
+          "vendorKey": "alibaba",
+          "vendorName": "Alibaba",
+          "catalogSlug": null
         }
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/aliyun_bailian/token_plan/",
       "sourceUrl": "https://www.aliyun.com/benefit/scene/tokenplan",
-      "lastVerifiedAt": "2026-11-19T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "aliyun_bailian/token_plan/standard",
@@ -1466,6 +1578,7 @@
         "Wan 2.7 Image Pro",
         "Qwen3.8 Max",
         "Qwen3.8 Flash",
+        "GLM-5.4",
         "Qwen4 Max",
         "GLM-5.3",
         "DeepSeek V4.1 Flash",
@@ -1620,6 +1733,13 @@
           "catalogSlug": "qwen3-8-flash"
         },
         {
+          "key": "glm-5.4",
+          "name": "GLM-5.4",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-4"
+        },
+        {
           "key": "qwen4-max",
           "name": "Qwen4 Max",
           "vendorKey": "alibaba",
@@ -1664,7 +1784,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/aliyun_bailian/token_plan/",
       "sourceUrl": "https://www.aliyun.com/benefit/scene/tokenplan",
-      "lastVerifiedAt": "2026-11-19T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "aliyun_bailian/token_plan/pro",
@@ -1695,6 +1815,7 @@
         "Qwen3.6 Flash",
         "Qwen3.8 Max",
         "Qwen3.8 Flash",
+        "GLM-5.4",
         "Qwen4 Max",
         "GLM-5.3",
         "DeepSeek V4.1 Flash",
@@ -1849,6 +1970,13 @@
           "catalogSlug": "qwen3-8-flash"
         },
         {
+          "key": "glm-5.4",
+          "name": "GLM-5.4",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-4"
+        },
+        {
           "key": "qwen4-max",
           "name": "Qwen4 Max",
           "vendorKey": "alibaba",
@@ -1893,7 +2021,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/aliyun_bailian/token_plan/",
       "sourceUrl": "https://www.aliyun.com/benefit/scene/tokenplan",
-      "lastVerifiedAt": "2026-11-19T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "anthropic_claude/product_subscription/pro",
@@ -3551,7 +3679,10 @@
         "Grok 4.6",
         "Grok 4.7",
         "Kimi K3",
-        "Gemini 4 Hydrogen"
+        "Gemini 4 Hydrogen",
+        "MAI-Code-1.1-Flash",
+        "MAI Code 2",
+        "MAI Code 2 Flash"
       ],
       "sellerKey": "github",
       "sellerName": "GitHub",
@@ -3708,11 +3839,32 @@
           "vendorKey": "google",
           "vendorName": "Google",
           "catalogSlug": "gemini-4-hydrogen"
+        },
+        {
+          "key": "mai-code-1.1-flash",
+          "name": "MAI-Code-1.1-Flash",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-1-1-flash"
+        },
+        {
+          "key": "mai-code-2",
+          "name": "MAI Code 2",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-2"
+        },
+        {
+          "key": "mai-code-2-flash",
+          "name": "MAI Code 2 Flash",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-2-flash"
         }
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/github/token_plan/",
       "sourceUrl": "https://github.com/features/copilot",
-      "lastVerifiedAt": "2026-11-19T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "github/token_plan/pro_plus",
@@ -3761,7 +3913,11 @@
         "Gemini 4 Hydrogen",
         "Gemini 4 Neon",
         "GPT-6.2 Sol",
-        "GPT-6.2 Astra"
+        "GPT-6.2 Astra",
+        "MAI-Code-1.1-Flash",
+        "MAI Code 2",
+        "MAI Code 2 Flash",
+        "GPT-5.4 nano"
       ],
       "sellerKey": "github",
       "sellerName": "GitHub",
@@ -4023,11 +4179,39 @@
           "vendorKey": "openai",
           "vendorName": "OpenAI",
           "catalogSlug": "gpt-6-2-astra"
+        },
+        {
+          "key": "mai-code-1.1-flash",
+          "name": "MAI-Code-1.1-Flash",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-1-1-flash"
+        },
+        {
+          "key": "mai-code-2",
+          "name": "MAI Code 2",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-2"
+        },
+        {
+          "key": "mai-code-2-flash",
+          "name": "MAI Code 2 Flash",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-2-flash"
+        },
+        {
+          "key": "gpt-5.4-nano",
+          "name": "GPT-5.4 nano",
+          "vendorKey": "openai",
+          "vendorName": "OpenAI",
+          "catalogSlug": "gpt-5-4-nano"
         }
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/github/token_plan/",
       "sourceUrl": "https://github.com/features/copilot",
-      "lastVerifiedAt": "2026-11-19T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "github/token_plan/free",
@@ -4104,7 +4288,6 @@
         "Grok 4.6",
         "Grok 4.7",
         "Kimi K3",
-        "Claude Opus 4.8",
         "Claude Opus 5",
         "Claude Opus 5.5",
         "Claude Fable 5",
@@ -4118,7 +4301,11 @@
         "Gemini 4 Hydrogen",
         "Gemini 4 Neon",
         "GPT-6.2 Sol",
-        "GPT-6.2 Astra"
+        "GPT-6.2 Astra",
+        "MAI-Code-1.1-Flash",
+        "MAI Code 2",
+        "MAI Code 2 Flash",
+        "GPT-5.4 nano"
       ],
       "sellerKey": "github",
       "sellerName": "GitHub",
@@ -4270,13 +4457,6 @@
           "catalogSlug": "kimik3"
         },
         {
-          "key": "claude-opus-4.8",
-          "name": "Claude Opus 4.8",
-          "vendorKey": "anthropic",
-          "vendorName": "Anthropic",
-          "catalogSlug": "claude-opus-4-8"
-        },
-        {
           "key": "claude-opus-5",
           "name": "Claude Opus 5",
           "vendorKey": "anthropic",
@@ -4373,11 +4553,39 @@
           "vendorKey": "openai",
           "vendorName": "OpenAI",
           "catalogSlug": "gpt-6-2-astra"
+        },
+        {
+          "key": "mai-code-1.1-flash",
+          "name": "MAI-Code-1.1-Flash",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-1-1-flash"
+        },
+        {
+          "key": "mai-code-2",
+          "name": "MAI Code 2",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-2"
+        },
+        {
+          "key": "mai-code-2-flash",
+          "name": "MAI Code 2 Flash",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-2-flash"
+        },
+        {
+          "key": "gpt-5.4-nano",
+          "name": "GPT-5.4 nano",
+          "vendorKey": "openai",
+          "vendorName": "OpenAI",
+          "catalogSlug": "gpt-5-4-nano"
         }
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/github/token_plan/",
       "sourceUrl": "https://docs.github.com/en/copilot/get-started/plans",
-      "lastVerifiedAt": "2026-11-19T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "github/token_plan/business",
@@ -4411,7 +4619,6 @@
         "Grok 4.6",
         "Grok 4.7",
         "Kimi K3",
-        "Claude Opus 4.8",
         "Claude Opus 5",
         "Claude Opus 5.5",
         "Claude Fable 5",
@@ -4425,7 +4632,10 @@
         "Gemini 4 Hydrogen",
         "Gemini 4 Neon",
         "GPT-6.2 Sol",
-        "GPT-6.2 Astra"
+        "GPT-6.2 Astra",
+        "MAI-Code-1.1-Flash",
+        "MAI Code 2",
+        "MAI Code 2 Flash"
       ],
       "sellerKey": "github",
       "sellerName": "GitHub",
@@ -4577,13 +4787,6 @@
           "catalogSlug": "kimik3"
         },
         {
-          "key": "claude-opus-4.8",
-          "name": "Claude Opus 4.8",
-          "vendorKey": "anthropic",
-          "vendorName": "Anthropic",
-          "catalogSlug": "claude-opus-4-8"
-        },
-        {
           "key": "claude-opus-5",
           "name": "Claude Opus 5",
           "vendorKey": "anthropic",
@@ -4680,11 +4883,32 @@
           "vendorKey": "openai",
           "vendorName": "OpenAI",
           "catalogSlug": "gpt-6-2-astra"
+        },
+        {
+          "key": "mai-code-1.1-flash",
+          "name": "MAI-Code-1.1-Flash",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-1-1-flash"
+        },
+        {
+          "key": "mai-code-2",
+          "name": "MAI Code 2",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-2"
+        },
+        {
+          "key": "mai-code-2-flash",
+          "name": "MAI Code 2 Flash",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-2-flash"
         }
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/github/token_plan/",
       "sourceUrl": "https://docs.github.com/en/copilot/get-started/plans",
-      "lastVerifiedAt": "2026-11-19T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "github/token_plan/enterprise",
@@ -4718,7 +4942,6 @@
         "Grok 4.6",
         "Grok 4.7",
         "Kimi K3",
-        "Claude Opus 4.8",
         "Claude Opus 5",
         "Claude Opus 5.5",
         "Claude Fable 5",
@@ -4732,7 +4955,10 @@
         "Gemini 4 Hydrogen",
         "Gemini 4 Neon",
         "GPT-6.2 Sol",
-        "GPT-6.2 Astra"
+        "GPT-6.2 Astra",
+        "MAI-Code-1.1-Flash",
+        "MAI Code 2",
+        "MAI Code 2 Flash"
       ],
       "sellerKey": "github",
       "sellerName": "GitHub",
@@ -4884,13 +5110,6 @@
           "catalogSlug": "kimik3"
         },
         {
-          "key": "claude-opus-4.8",
-          "name": "Claude Opus 4.8",
-          "vendorKey": "anthropic",
-          "vendorName": "Anthropic",
-          "catalogSlug": "claude-opus-4-8"
-        },
-        {
           "key": "claude-opus-5",
           "name": "Claude Opus 5",
           "vendorKey": "anthropic",
@@ -4987,11 +5206,32 @@
           "vendorKey": "openai",
           "vendorName": "OpenAI",
           "catalogSlug": "gpt-6-2-astra"
+        },
+        {
+          "key": "mai-code-1.1-flash",
+          "name": "MAI-Code-1.1-Flash",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-1-1-flash"
+        },
+        {
+          "key": "mai-code-2",
+          "name": "MAI Code 2",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-2"
+        },
+        {
+          "key": "mai-code-2-flash",
+          "name": "MAI Code 2 Flash",
+          "vendorKey": "microsoft",
+          "vendorName": "Microsoft",
+          "catalogSlug": "mai-code-2-flash"
         }
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/github/token_plan/",
       "sourceUrl": "https://docs.github.com/en/copilot/get-started/plans",
-      "lastVerifiedAt": "2026-11-19T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "huawei/token_plan/lite",
@@ -7558,6 +7798,7 @@
       "monthlyPriceUSD": null,
       "includedQuota": [],
       "modelsCovered": [
+        "MiniMax M4",
         "MiniMax M3.1 Flash",
         "MiniMax H3 Image"
       ],
@@ -7603,6 +7844,13 @@
       "agentConcurrencyMax": null,
       "models": [
         {
+          "key": "minimax-m4",
+          "name": "MiniMax M4",
+          "vendorKey": "minimax",
+          "vendorName": "MiniMax",
+          "catalogSlug": "minimax-m4"
+        },
+        {
           "key": "minimax-m3.1-flash",
           "name": "MiniMax M3.1 Flash",
           "vendorKey": "minimax",
@@ -7619,7 +7867,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/minimax/m_plan/",
       "sourceUrl": "https://www.minimax.cn/m-plan",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "minimax/m_plan/explore",
@@ -7628,6 +7876,7 @@
       "monthlyPriceUSD": null,
       "includedQuota": [],
       "modelsCovered": [
+        "MiniMax M4",
         "MiniMax M3.1 Flash",
         "MiniMax H3",
         "MiniMax H3 Image",
@@ -7675,6 +7924,13 @@
       "agentConcurrencyMax": null,
       "models": [
         {
+          "key": "minimax-m4",
+          "name": "MiniMax M4",
+          "vendorKey": "minimax",
+          "vendorName": "MiniMax",
+          "catalogSlug": "minimax-m4"
+        },
+        {
           "key": "minimax-m3.1-flash",
           "name": "MiniMax M3.1 Flash",
           "vendorKey": "minimax",
@@ -7705,7 +7961,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/minimax/m_plan/",
       "sourceUrl": "https://www.minimax.cn/m-plan",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "minimax/m_plan/build",
@@ -7714,6 +7970,7 @@
       "monthlyPriceUSD": null,
       "includedQuota": [],
       "modelsCovered": [
+        "MiniMax M4",
         "MiniMax M3.1 Flash",
         "MiniMax H3",
         "MiniMax H3 Image",
@@ -7761,6 +8018,13 @@
       "agentConcurrencyMax": null,
       "models": [
         {
+          "key": "minimax-m4",
+          "name": "MiniMax M4",
+          "vendorKey": "minimax",
+          "vendorName": "MiniMax",
+          "catalogSlug": "minimax-m4"
+        },
+        {
           "key": "minimax-m3.1-flash",
           "name": "MiniMax M3.1 Flash",
           "vendorKey": "minimax",
@@ -7791,7 +8055,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/minimax/m_plan/",
       "sourceUrl": "https://www.minimax.cn/m-plan",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "mobilecloud/coding_plan/lite",
@@ -9586,6 +9850,7 @@
         "Step 3.5 Flash 2603",
         "Step 3.5 Flash",
         "Step Router V1",
+        "Step 5",
         "Step 5 Preview"
       ],
       "sellerKey": "stepfun",
@@ -9594,11 +9859,11 @@
       "productName": "StepFun Step Plan",
       "productType": "coding_plan",
       "planKey": "flash_mini",
-      "planName": "Flash Mini",
+      "planName": "Mini",
       "tierFamily": "lite",
       "audienceType": "both",
-      "status": "on_sale",
-      "statusNote": "On sale.",
+      "status": "limited",
+      "statusNote": "Closed to new purchases on 2026-11-20. Mini subscriptions from before that date keep their quota and price, including auto-renew. The original plan can be bought again within 15x24 hours after expiry.",
       "region": null,
       "prices": [
         {
@@ -9679,6 +9944,13 @@
           "catalogSlug": null
         },
         {
+          "key": "step-5",
+          "name": "Step 5",
+          "vendorKey": "stepfun",
+          "vendorName": "StepFun",
+          "catalogSlug": "step-5"
+        },
+        {
           "key": "step-5-preview",
           "name": "Step 5 Preview",
           "vendorKey": "stepfun",
@@ -9688,7 +9960,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/stepfun/coding_plan/",
       "sourceUrl": "https://platform.stepfun.com/step-plan",
-      "lastVerifiedAt": "2026-10-20T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "stepfun/coding_plan/flash_plus",
@@ -9711,6 +9983,7 @@
         "Step 3.5 Flash 2603",
         "Step 3.5 Flash",
         "Step Router V1",
+        "Step 5",
         "Step 5 Preview"
       ],
       "sellerKey": "stepfun",
@@ -9719,11 +9992,11 @@
       "productName": "StepFun Step Plan",
       "productType": "coding_plan",
       "planKey": "flash_plus",
-      "planName": "Flash Plus",
+      "planName": "Plus",
       "tierFamily": "other",
       "audienceType": "both",
       "status": "on_sale",
-      "statusNote": "On sale.",
+      "statusNote": "On sale. Step 5 and Step 5 Preview use twice the credits on weekdays 09:00-12:00 and 14:00-18:00 Beijing time.",
       "region": null,
       "prices": [
         {
@@ -9804,6 +10077,13 @@
           "catalogSlug": null
         },
         {
+          "key": "step-5",
+          "name": "Step 5",
+          "vendorKey": "stepfun",
+          "vendorName": "StepFun",
+          "catalogSlug": "step-5"
+        },
+        {
           "key": "step-5-preview",
           "name": "Step 5 Preview",
           "vendorKey": "stepfun",
@@ -9813,7 +10093,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/stepfun/coding_plan/",
       "sourceUrl": "https://platform.stepfun.com/step-plan",
-      "lastVerifiedAt": "2026-10-20T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "stepfun/coding_plan/flash_pro",
@@ -9836,6 +10116,7 @@
         "Step 3.5 Flash 2603",
         "Step 3.5 Flash",
         "Step Router V1",
+        "Step 5",
         "Step 5 Preview"
       ],
       "sellerKey": "stepfun",
@@ -9844,11 +10125,11 @@
       "productName": "StepFun Step Plan",
       "productType": "coding_plan",
       "planKey": "flash_pro",
-      "planName": "Flash Pro",
+      "planName": "Pro",
       "tierFamily": "pro",
       "audienceType": "both",
       "status": "on_sale",
-      "statusNote": "On sale.",
+      "statusNote": "On sale. Step 5 and Step 5 Preview use twice the credits on weekdays 09:00-12:00 and 14:00-18:00 Beijing time.",
       "region": null,
       "prices": [
         {
@@ -9929,6 +10210,13 @@
           "catalogSlug": null
         },
         {
+          "key": "step-5",
+          "name": "Step 5",
+          "vendorKey": "stepfun",
+          "vendorName": "StepFun",
+          "catalogSlug": "step-5"
+        },
+        {
           "key": "step-5-preview",
           "name": "Step 5 Preview",
           "vendorKey": "stepfun",
@@ -9938,7 +10226,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/stepfun/coding_plan/",
       "sourceUrl": "https://platform.stepfun.com/step-plan",
-      "lastVerifiedAt": "2026-10-20T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "stepfun/coding_plan/flash_max",
@@ -9950,7 +10238,7 @@
           "window": "month",
           "unit": "credit",
           "kind": "exact",
-          "min": 40000000000,
+          "min": 20000000000,
           "max": null,
           "origin": "official",
           "estimated": false
@@ -9961,6 +10249,7 @@
         "Step 3.5 Flash 2603",
         "Step 3.5 Flash",
         "Step Router V1",
+        "Step 5",
         "Step 5 Preview"
       ],
       "sellerKey": "stepfun",
@@ -9969,39 +10258,39 @@
       "productName": "StepFun Step Plan",
       "productType": "coding_plan",
       "planKey": "flash_max",
-      "planName": "Flash Max",
+      "planName": "Max",
       "tierFamily": "max",
       "audienceType": "both",
       "status": "on_sale",
-      "statusNote": "On sale.",
+      "statusNote": "New purchases are 20,000M credits per month at ¥399/month. Max subscriptions from before 2026-11-20 (40,000M / ¥699) keep that quota and price, including auto-renew.",
       "region": null,
       "prices": [
         {
           "period": "month",
           "currency": "CNY",
           "kind": "exact",
-          "amount": 699,
+          "amount": 399,
           "listAmount": null,
-          "displayText": "",
-          "note": ""
+          "displayText": "¥399/month",
+          "note": "Price for a new purchase. Max subscriptions from before 2026-11-20 still auto-renew at 40,000M / ¥699."
         },
         {
           "period": "quarter",
           "currency": "CNY",
           "kind": "exact",
-          "amount": 1889,
+          "amount": 1129,
           "listAmount": null,
-          "displayText": "",
-          "note": ""
+          "displayText": "¥1,129/quarter",
+          "note": "Price for a new purchase. Max subscriptions from before 2026-11-20 still auto-renew at 40,000M / ¥699."
         },
         {
           "period": "year",
           "currency": "CNY",
           "kind": "exact",
-          "amount": 6666,
+          "amount": 4266,
           "listAmount": null,
-          "displayText": "",
-          "note": ""
+          "displayText": "¥4,266/year",
+          "note": "Price for a new purchase. Max subscriptions from before 2026-11-20 still auto-renew at 40,000M / ¥699."
         }
       ],
       "quotas": {
@@ -10010,12 +10299,12 @@
             "window": "month",
             "metric": "credit",
             "kind": "exact",
-            "amountMin": 40000000000,
+            "amountMin": 20000000000,
             "amountMax": null,
             "estimated": false,
             "measuredToken": null,
             "origin": "official",
-            "note": "Step Plan monthly credit pool: 40000M credits per month, issued at month start and cleared at month end."
+            "note": "New purchases receive 20,000M credits per month. Max subscriptions from before 2026-11-20 stay at 40,000M per month until that subscription ends."
           }
         ],
         "derived": [],
@@ -10054,6 +10343,13 @@
           "catalogSlug": null
         },
         {
+          "key": "step-5",
+          "name": "Step 5",
+          "vendorKey": "stepfun",
+          "vendorName": "StepFun",
+          "catalogSlug": "step-5"
+        },
+        {
           "key": "step-5-preview",
           "name": "Step 5 Preview",
           "vendorKey": "stepfun",
@@ -10063,7 +10359,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/stepfun/coding_plan/",
       "sourceUrl": "https://platform.stepfun.com/step-plan",
-      "lastVerifiedAt": "2026-10-20T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "stepfun/coding_plan/extra_bundle_small",
@@ -14037,7 +14333,9 @@
       "modelsCovered": [
         "MiMo V2.5 TTS",
         "MiMo-V2.6-Pro",
-        "MiMo-V2.6-Flash"
+        "MiMo-V2.6-Flash",
+        "MiMo-V2.5-TTS-VoiceClone",
+        "MiMo-V2.5-TTS-VoiceDesign"
       ],
       "sellerKey": "xiaomi_mimo",
       "sellerName": "Xiaomi MiMo",
@@ -14115,7 +14413,7 @@
           "name": "MiMo V2.5 TTS",
           "vendorKey": "xiaomi",
           "vendorName": "Xiaomi",
-          "catalogSlug": null
+          "catalogSlug": "mimo-v2-5-tts"
         },
         {
           "key": "mimo-v2.6-pro",
@@ -14130,11 +14428,25 @@
           "vendorKey": "xiaomi",
           "vendorName": "Xiaomi",
           "catalogSlug": "mimo-v2-6-flash"
+        },
+        {
+          "key": "mimo-v2.5-tts-voiceclone",
+          "name": "MiMo-V2.5-TTS-VoiceClone",
+          "vendorKey": "xiaomi",
+          "vendorName": "Xiaomi",
+          "catalogSlug": "mimo-v2-5-tts-voiceclone"
+        },
+        {
+          "key": "mimo-v2.5-tts-voicedesign",
+          "name": "MiMo-V2.5-TTS-VoiceDesign",
+          "vendorKey": "xiaomi",
+          "vendorName": "Xiaomi",
+          "catalogSlug": "mimo-v2-5-tts-voicedesign"
         }
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/xiaomi_mimo/token_plan/",
       "sourceUrl": "https://mimo.mi.com/",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "xiaomi_mimo/token_plan/standard",
@@ -14155,7 +14467,9 @@
       "modelsCovered": [
         "MiMo V2.5 TTS",
         "MiMo-V2.6-Pro",
-        "MiMo-V2.6-Flash"
+        "MiMo-V2.6-Flash",
+        "MiMo-V2.5-TTS-VoiceClone",
+        "MiMo-V2.5-TTS-VoiceDesign"
       ],
       "sellerKey": "xiaomi_mimo",
       "sellerName": "Xiaomi MiMo",
@@ -14233,7 +14547,7 @@
           "name": "MiMo V2.5 TTS",
           "vendorKey": "xiaomi",
           "vendorName": "Xiaomi",
-          "catalogSlug": null
+          "catalogSlug": "mimo-v2-5-tts"
         },
         {
           "key": "mimo-v2.6-pro",
@@ -14248,11 +14562,25 @@
           "vendorKey": "xiaomi",
           "vendorName": "Xiaomi",
           "catalogSlug": "mimo-v2-6-flash"
+        },
+        {
+          "key": "mimo-v2.5-tts-voiceclone",
+          "name": "MiMo-V2.5-TTS-VoiceClone",
+          "vendorKey": "xiaomi",
+          "vendorName": "Xiaomi",
+          "catalogSlug": "mimo-v2-5-tts-voiceclone"
+        },
+        {
+          "key": "mimo-v2.5-tts-voicedesign",
+          "name": "MiMo-V2.5-TTS-VoiceDesign",
+          "vendorKey": "xiaomi",
+          "vendorName": "Xiaomi",
+          "catalogSlug": "mimo-v2-5-tts-voicedesign"
         }
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/xiaomi_mimo/token_plan/",
       "sourceUrl": "https://mimo.mi.com/",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "xiaomi_mimo/token_plan/pro",
@@ -14273,7 +14601,10 @@
       "modelsCovered": [
         "MiMo V2.5 TTS",
         "MiMo-V2.6-Pro",
-        "MiMo-V2.6-Flash"
+        "MiMo-V2.6-Pro-UltraSpeed",
+        "MiMo-V2.6-Flash",
+        "MiMo-V2.5-TTS-VoiceClone",
+        "MiMo-V2.5-TTS-VoiceDesign"
       ],
       "sellerKey": "xiaomi_mimo",
       "sellerName": "Xiaomi MiMo",
@@ -14351,7 +14682,7 @@
           "name": "MiMo V2.5 TTS",
           "vendorKey": "xiaomi",
           "vendorName": "Xiaomi",
-          "catalogSlug": null
+          "catalogSlug": "mimo-v2-5-tts"
         },
         {
           "key": "mimo-v2.6-pro",
@@ -14361,16 +14692,37 @@
           "catalogSlug": "mimo-v2-6-pro"
         },
         {
+          "key": "mimo-v2.6-pro-ultraspeed",
+          "name": "MiMo-V2.6-Pro-UltraSpeed",
+          "vendorKey": "xiaomi",
+          "vendorName": "Xiaomi",
+          "catalogSlug": "mimo-v2-6-pro-ultraspeed"
+        },
+        {
           "key": "mimo-v2.6-flash",
           "name": "MiMo-V2.6-Flash",
           "vendorKey": "xiaomi",
           "vendorName": "Xiaomi",
           "catalogSlug": "mimo-v2-6-flash"
+        },
+        {
+          "key": "mimo-v2.5-tts-voiceclone",
+          "name": "MiMo-V2.5-TTS-VoiceClone",
+          "vendorKey": "xiaomi",
+          "vendorName": "Xiaomi",
+          "catalogSlug": "mimo-v2-5-tts-voiceclone"
+        },
+        {
+          "key": "mimo-v2.5-tts-voicedesign",
+          "name": "MiMo-V2.5-TTS-VoiceDesign",
+          "vendorKey": "xiaomi",
+          "vendorName": "Xiaomi",
+          "catalogSlug": "mimo-v2-5-tts-voicedesign"
         }
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/xiaomi_mimo/token_plan/",
       "sourceUrl": "https://mimo.mi.com/",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "xiaomi_mimo/token_plan/max",
@@ -14391,7 +14743,10 @@
       "modelsCovered": [
         "MiMo V2.5 TTS",
         "MiMo-V2.6-Pro",
-        "MiMo-V2.6-Flash"
+        "MiMo-V2.6-Pro-UltraSpeed",
+        "MiMo-V2.6-Flash",
+        "MiMo-V2.5-TTS-VoiceClone",
+        "MiMo-V2.5-TTS-VoiceDesign"
       ],
       "sellerKey": "xiaomi_mimo",
       "sellerName": "Xiaomi MiMo",
@@ -14469,7 +14824,7 @@
           "name": "MiMo V2.5 TTS",
           "vendorKey": "xiaomi",
           "vendorName": "Xiaomi",
-          "catalogSlug": null
+          "catalogSlug": "mimo-v2-5-tts"
         },
         {
           "key": "mimo-v2.6-pro",
@@ -14479,16 +14834,37 @@
           "catalogSlug": "mimo-v2-6-pro"
         },
         {
+          "key": "mimo-v2.6-pro-ultraspeed",
+          "name": "MiMo-V2.6-Pro-UltraSpeed",
+          "vendorKey": "xiaomi",
+          "vendorName": "Xiaomi",
+          "catalogSlug": "mimo-v2-6-pro-ultraspeed"
+        },
+        {
           "key": "mimo-v2.6-flash",
           "name": "MiMo-V2.6-Flash",
           "vendorKey": "xiaomi",
           "vendorName": "Xiaomi",
           "catalogSlug": "mimo-v2-6-flash"
+        },
+        {
+          "key": "mimo-v2.5-tts-voiceclone",
+          "name": "MiMo-V2.5-TTS-VoiceClone",
+          "vendorKey": "xiaomi",
+          "vendorName": "Xiaomi",
+          "catalogSlug": "mimo-v2-5-tts-voiceclone"
+        },
+        {
+          "key": "mimo-v2.5-tts-voicedesign",
+          "name": "MiMo-V2.5-TTS-VoiceDesign",
+          "vendorKey": "xiaomi",
+          "vendorName": "Xiaomi",
+          "catalogSlug": "mimo-v2-5-tts-voicedesign"
         }
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/xiaomi_mimo/token_plan/",
       "sourceUrl": "https://mimo.mi.com/",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "youyun/coding_plan/mini",
@@ -15566,6 +15942,7 @@
         }
       ],
       "modelsCovered": [
+        "GLM-5.4",
         "GLM-5.3",
         "GLM-5.3 Flash"
       ],
@@ -15643,6 +16020,13 @@
       "agentConcurrencyMax": null,
       "models": [
         {
+          "key": "glm-5.4",
+          "name": "GLM-5.4",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-4"
+        },
+        {
           "key": "glm-5.3",
           "name": "GLM-5.3",
           "vendorKey": "zhipu",
@@ -15659,7 +16043,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/zhipu/coding_plan/",
       "sourceUrl": "https://www.bigmodel.cn/glm-coding?plantype=personal",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "zhipu/coding_plan/pro",
@@ -15687,6 +16071,7 @@
         }
       ],
       "modelsCovered": [
+        "GLM-5.4",
         "GLM-5.3",
         "GLM-5.3 Flash"
       ],
@@ -15764,6 +16149,13 @@
       "agentConcurrencyMax": null,
       "models": [
         {
+          "key": "glm-5.4",
+          "name": "GLM-5.4",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-4"
+        },
+        {
           "key": "glm-5.3",
           "name": "GLM-5.3",
           "vendorKey": "zhipu",
@@ -15780,7 +16172,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/zhipu/coding_plan/",
       "sourceUrl": "https://www.bigmodel.cn/glm-coding?plantype=personal",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "zhipu/coding_plan/max",
@@ -15808,6 +16200,7 @@
         }
       ],
       "modelsCovered": [
+        "GLM-5.4",
         "GLM-5.3",
         "GLM-5.3 Flash"
       ],
@@ -15885,6 +16278,13 @@
       "agentConcurrencyMax": null,
       "models": [
         {
+          "key": "glm-5.4",
+          "name": "GLM-5.4",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-4"
+        },
+        {
           "key": "glm-5.3",
           "name": "GLM-5.3",
           "vendorKey": "zhipu",
@@ -15901,7 +16301,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/zhipu/coding_plan/",
       "sourceUrl": "https://www.bigmodel.cn/glm-coding?plantype=personal",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "zhipu/coding_plan/standard",
@@ -15929,6 +16329,7 @@
         }
       ],
       "modelsCovered": [
+        "GLM-5.4",
         "GLM-5.3",
         "GLM-5.3 Flash"
       ],
@@ -15997,6 +16398,13 @@
       "agentConcurrencyMax": null,
       "models": [
         {
+          "key": "glm-5.4",
+          "name": "GLM-5.4",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-4"
+        },
+        {
           "key": "glm-5.3",
           "name": "GLM-5.3",
           "vendorKey": "zhipu",
@@ -16013,7 +16421,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/zhipu/coding_plan/",
       "sourceUrl": "https://www.bigmodel.cn/glm-coding?plantype=team",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "zhipu/coding_plan/advanced",
@@ -16041,6 +16449,7 @@
         }
       ],
       "modelsCovered": [
+        "GLM-5.4",
         "GLM-5.3",
         "GLM-5.3 Flash"
       ],
@@ -16109,6 +16518,13 @@
       "agentConcurrencyMax": null,
       "models": [
         {
+          "key": "glm-5.4",
+          "name": "GLM-5.4",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-4"
+        },
+        {
           "key": "glm-5.3",
           "name": "GLM-5.3",
           "vendorKey": "zhipu",
@@ -16125,7 +16541,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/zhipu/coding_plan/",
       "sourceUrl": "https://www.bigmodel.cn/glm-coding?plantype=team",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "zhipu_intl/coding_plan/lite",
@@ -16162,6 +16578,7 @@
         }
       ],
       "modelsCovered": [
+        "GLM-5.4",
         "GLM-5.3",
         "GLM-5.3 Flash"
       ],
@@ -16250,6 +16667,13 @@
       "agentConcurrencyMax": null,
       "models": [
         {
+          "key": "glm-5.4",
+          "name": "GLM-5.4",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-4"
+        },
+        {
           "key": "glm-5.3",
           "name": "GLM-5.3",
           "vendorKey": "zhipu",
@@ -16266,7 +16690,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/zhipu_intl/coding_plan/",
       "sourceUrl": "https://z.ai/subscribe",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "zhipu_intl/coding_plan/pro",
@@ -16303,6 +16727,7 @@
         }
       ],
       "modelsCovered": [
+        "GLM-5.4",
         "GLM-5.3",
         "GLM-5.3 Flash"
       ],
@@ -16391,6 +16816,13 @@
       "agentConcurrencyMax": null,
       "models": [
         {
+          "key": "glm-5.4",
+          "name": "GLM-5.4",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-4"
+        },
+        {
           "key": "glm-5.3",
           "name": "GLM-5.3",
           "vendorKey": "zhipu",
@@ -16407,7 +16839,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/zhipu_intl/coding_plan/",
       "sourceUrl": "https://z.ai/subscribe",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "zhipu_intl/coding_plan/max",
@@ -16444,6 +16876,7 @@
         }
       ],
       "modelsCovered": [
+        "GLM-5.4",
         "GLM-5.3",
         "GLM-5.3 Flash"
       ],
@@ -16532,6 +16965,13 @@
       "agentConcurrencyMax": null,
       "models": [
         {
+          "key": "glm-5.4",
+          "name": "GLM-5.4",
+          "vendorKey": "zhipu",
+          "vendorName": "Zhipu AI",
+          "catalogSlug": "glm-5-4"
+        },
+        {
           "key": "glm-5.3",
           "name": "GLM-5.3",
           "vendorKey": "zhipu",
@@ -16548,7 +16988,7 @@
       ],
       "url": "https://www.hvoyai.com/en/coding-plans/zhipu_intl/coding_plan/",
       "sourceUrl": "https://z.ai/subscribe",
-      "lastVerifiedAt": "2026-11-13T00:00:00.000+08:00"
+      "lastVerifiedAt": "2026-12-11T00:00:00.000+08:00"
     },
     {
       "ref": "cursor/product_subscription/hobby",
