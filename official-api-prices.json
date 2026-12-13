@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T00:10:04.995Z",
+  "generatedAt": "2026-12-13T00:10:04.469Z",
   "currency": "USD",
   "perTokens": 1000000,
   "region": "intl",
@@ -17,6 +17,26 @@
       "sourceProviderId": "anthropic",
       "sourceModelId": "claude-opus-5-5",
       "syncedAt": "2026-10-04T14:55:10.144Z",
+      "verifiedAt": null
+    },
+    {
+      "modelId": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "provider": "openai",
+      "officialInputPriceUSD": 8,
+      "officialOutputPriceUSD": 40,
+      "tiers": [
+        {
+          "minContextTokens": 272000,
+          "officialInputPriceUSD": 16,
+          "officialOutputPriceUSD": 60
+        }
+      ],
+      "sourceType": "models_dev",
+      "sourceUrl": "https://models.dev/catalog.json",
+      "sourceProviderId": "openai",
+      "sourceModelId": "gpt-6.3-astra",
+      "syncedAt": "2026-12-11T20:13:03.946Z",
       "verifiedAt": null
     },
     {
@@ -311,20 +331,6 @@
       "sourceProviderId": "anthropic",
       "sourceModelId": "claude-opus-4-7",
       "syncedAt": "2026-10-04T14:55:10.340Z",
-      "verifiedAt": null
-    },
-    {
-      "modelId": "claude-opus-4-8",
-      "name": "Claude Opus 4.8",
-      "provider": "anthropic",
-      "officialInputPriceUSD": 5,
-      "officialOutputPriceUSD": 25,
-      "tiers": [],
-      "sourceType": "models_dev",
-      "sourceUrl": "https://models.dev/catalog.json",
-      "sourceProviderId": "anthropic",
-      "sourceModelId": "claude-opus-4-8",
-      "syncedAt": "2026-10-04T14:55:10.233Z",
       "verifiedAt": null
     }
   ]
