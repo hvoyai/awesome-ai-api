@@ -51,123 +51,123 @@
 <!-- HVOY_RANKING_START -->
 ## AI API 中转站实时排行榜
 
-> 数据更新于 2026-12-24，当前共收录 1144 个站点。数据来自 [禾维 AI](https://www.hvoyai.com)，会随站点探测结果和公开信息定期更新。
+> 数据更新于 2026-12-25，当前共收录 1146 个站点。数据来自 [禾维 AI](https://www.hvoyai.com)，会随站点探测结果和公开信息定期更新。
 
 | 排名 | 站点 | 在线率 | 平均延迟 | 模型数量 | 主要模型厂商 | 用户评分 | 支付方式 | 退款 | 发票 |
 | ---: | --- | ---: | ---: | ---: | --- | --- | --- | --- | --- |
-| 1 | [ToTokens](<https://www.hvoyai.com/sites/totokenscc/>) | 97.5% | 4140 ms | 40 | OpenAI、Anthropic、Google、xAI | 4.3（11 条） | USDT、微信、支付宝、信用卡 | 支持 | 支持 |
-| 2 | [云渡](<https://www.hvoyai.com/sites/yundulol/>) | 78.3% | 3730 ms | 42 | OpenAI、Anthropic、DeepSeek、Google | 5.0（4 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
-| 3 | [Modelflare](<https://www.hvoyai.com/sites/originmodelflaredev/>) | 98.3% | 5150 ms | 63 | Anthropic、OpenAI、Google、DeepSeek、月之暗面、智谱、xAI、阿里云、ByteDance、MiniMax、小米 | 3.9（47 条） | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 4 | [sidrune](<https://www.hvoyai.com/sites/sidruneai/>) | 99.4% | 4870 ms | 82 | Anthropic、OpenAI、Google、DeepSeek、Meta、月之暗面、智谱、xAI | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
-| 5 | [88API Token聚合平台](<https://www.hvoyai.com/sites/88apinet/>) | 99.1% | 4590 ms | 73 | OpenAI、Anthropic、Google、xAI、阿里云、DeepSeek、月之暗面、智谱、ByteDance、MiniMax、腾讯、小米 | 5.0（3 条） | USDT、支付宝、对公转账、信用卡 | 不支持 | 支持 |
-| 6 | [ToolCode](<https://www.hvoyai.com/sites/toolcodecc/>) | 99.7% | 3290 ms | 40 | OpenAI、Anthropic、DeepSeek、Google、xAI、Cursor | 5.0（1 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
-| 7 | [灵算](<https://www.hvoyai.com/sites/lingsuansi/>) | 97.2% | 3740 ms | 38 | OpenAI、Anthropic、Google、DeepSeek、MiniMax、月之暗面、智谱、xAI | 4.2（18 条） | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 8 | [Token Link](<https://www.hvoyai.com/sites/tokenlinknet/>) | 97.8% | 5240 ms | 49 | Anthropic、OpenAI、Google、DeepSeek、MiniMax、月之暗面、阶跃星辰、小米、智谱 | 5.0（3 条） | 暂无信息 | 暂无信息 | 暂无信息 |
-| 9 | [灵珑AI](<https://www.hvoyai.com/sites/linlongscom/>) | 100% | 3870 ms | 52 | OpenAI、Google、Anthropic、阿里云、DeepSeek、月之暗面、智谱、xAI | 暂无评分 | 微信、支付宝、对公转账 | 支持 | 支持 |
-| 10 | [TokenBay](<https://www.hvoyai.com/sites/tokenbaycom/>) | 100% | 4290 ms | 35 | 阿里云、ByteDance、DeepSeek、MiniMax、月之暗面、智谱 | 暂无评分 | 微信 | 暂无信息 | 支持 |
-| 11 | [aiaimark](<https://www.hvoyai.com/sites/aiaimarkcom/>) | 99.8% | 3840 ms | 40 | OpenAI、Anthropic、DeepSeek、Google、MiniMax、月之暗面、智谱、xAI | 5.0（2 条） | USDT、微信、支付宝、信用卡 | 支持 | 不支持 |
-| 12 | [速蹬](<https://www.hvoyai.com/sites/sudengcc/>) | 99.6% | 3520 ms | 29 | OpenAI、Anthropic、DeepSeek、Google、智谱 | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 13 | [icreat](<https://www.hvoyai.com/sites/icreatai/>) | 82.2% | 5290 ms | 63 | 阿里云、Anthropic、ByteDance、DeepSeek、Google、MiniMax、月之暗面、OpenAI、腾讯、小米、智谱、xAI | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 14 | [词易](<https://www.hvoyai.com/sites/chiyicncom/>) | 97.2% | 4760 ms | 50 | OpenAI、Anthropic、Google、DeepSeek、MiniMax、智谱 | 4.4（7 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
-| 15 | [9527code](<https://www.hvoyai.com/sites/9527codefun/>) | 99.8% | 5500 ms | 126 | OpenAI、Anthropic、ByteDance、Google、MiniMax、DeepSeek、月之暗面、阿里云、智谱、xAI | 4.9（61 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
-| 16 | [极客API](<https://www.hvoyai.com/sites/aipass123com/>) | 87.9% | 5810 ms | 8 | OpenAI、Anthropic、DeepSeek、Google | 暂无评分 | 微信、支付宝 | 不支持 | 支持 |
-| 17 | [叙鸥API](<https://www.hvoyai.com/sites/apixuocc/>) | 98% | 8140 ms | 35 | OpenAI、Anthropic、xAI、DeepSeek、Google、月之暗面、智谱 | 5.0（1 条） | USDT、支付宝 | 暂无信息 | 暂无信息 |
-| 18 | [Top-API](<https://www.hvoyai.com/sites/topapiio/>) | 95.6% | 4680 ms | 43 | Anthropic、OpenAI、Google、xAI、DeepSeek、MiniMax、月之暗面、智谱 | 5.0（3 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
-| 19 | [ZNB.ai](<https://www.hvoyai.com/sites/znbcodecom/>) | 99.7% | 5040 ms | 41 | Anthropic、OpenAI、DeepSeek、Google、MiniMax、月之暗面、智谱、xAI | 5.0（1 条） | USDT、微信、支付宝 | 支持 | 不支持 |
-| 20 | [ccgo](<https://www.hvoyai.com/sites/ccgoaiclub/>) | 87.1% | 5160 ms | 36 | OpenAI、Anthropic、Google、Cursor、xAI | 5.0（1 条） | 微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 21 | [Ntoken](<https://www.hvoyai.com/sites/ntokendev/>) | 78.6% | 6780 ms | 19 | Anthropic、OpenAI、xAI | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
-| 22 | [哈吉米 API](<https://www.hvoyai.com/sites/hajimimen/>) | 98.3% | 6430 ms | 69 | Anthropic、Google、OpenAI、xAI、阿里云、MiniMax、月之暗面、小米、智谱、DeepSeek、腾讯 | 1.0（1 条） | USDT、微信、支付宝 | 支持 | 支持 |
-| 23 | [吉吉不降智AI](<https://www.hvoyai.com/sites/jijicc/>) | 72.4% | 5240 ms | 50 | OpenAI、Anthropic、Google、DeepSeek、MiniMax、月之暗面、智谱、阿里云、xAI | 暂无评分 | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
-| 24 | [724codes](<https://www.hvoyai.com/sites/724codescom/>) | 86.4% | 4320 ms | 29 | Anthropic、Google、OpenAI | 3.0（2 条） | 暂无信息 | 支持 | 不支持 |
-| 25 | [词元玩家](<https://www.hvoyai.com/sites/tokenplayercn/>) | 100% | 2160 ms | 7 | DeepSeek、MiniMax、月之暗面、智谱 | 暂无评分 | 微信、支付宝、对公转账 | 暂无信息 | 支持 |
-| 26 | [SudoCode](<https://www.hvoyai.com/sites/sudocodechat/>) | 100% | 3480 ms | 29 | Anthropic、OpenAI、DeepSeek | 4.8（9 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
-| 27 | [Moniker](<https://www.hvoyai.com/sites/aimonikertop/>) | 97.8% | 3910 ms | 70 | Anthropic、OpenAI、DeepSeek、智谱、Google、阿里云、月之暗面、MiniMax、xAI | 暂无评分 | 支付宝 | 支持 | 支持 |
-| 28 | [hao.ai](<https://www.hvoyai.com/sites/haoai/>) | 99% | 4140 ms | 26 | Anthropic、OpenAI | 5.0（3 条） | USDT、微信、支付宝、对公转账、信用卡 | 暂无信息 | 支持 |
-| 29 | [小锦鲤ai](<https://www.hvoyai.com/sites/xiaojinlisite/>) | 98.9% | 4670 ms | 21 | OpenAI、DeepSeek、阿里云、MiniMax、月之暗面、智谱 | 暂无评分 | 支付宝 | 暂无信息 | 暂无信息 |
-| 30 | [积木猫](<https://www.hvoyai.com/sites/aibrickcatcom/>) | 100% | 4300 ms | 44 | OpenAI、Anthropic、Google、xAI | 暂无评分 | 微信、支付宝、对公转账、信用卡 | 暂无信息 | 支持 |
-| 31 | [卡扣AI](<https://www.hvoyai.com/sites/kakouaitop/>) | 99.8% | 4900 ms | 10 | OpenAI、Anthropic、DeepSeek | 5.0（1 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
-| 32 | [燃点AI](<https://www.hvoyai.com/sites/airandiancom/>) | 98.3% | 4710 ms | 33 | ByteDance、阿里云、Anthropic、DeepSeek、MiniMax、月之暗面、智谱 | 暂无评分 | 微信、支付宝、对公转账 | 支持 | 支持 |
-| 33 | [V字节](<https://www.hvoyai.com/sites/vbyteai/>) | 97.1% | 3430 ms | 32 | OpenAI、Anthropic、Google | 暂无评分 | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
-| 34 | [BuyToken](<https://www.hvoyai.com/sites/buytokenus/>) | 93.1% | 6390 ms | 48 | Anthropic、OpenAI、Google、DeepSeek、MiniMax、月之暗面、智谱、xAI | 5.0（1 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
-| 35 | [sudocode.us](<https://www.hvoyai.com/sites/sudocodeus/>) | 97.4% | 5280 ms | 62 | Anthropic、Google、OpenAI、智谱、xAI、DeepSeek、月之暗面、MiniMax | 暂无评分 | 微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 36 | [云梦](<https://www.hvoyai.com/sites/apiyunmengsale/>) | 99.7% | 5660 ms | 7 | Google、OpenAI | 暂无评分 | 微信、支付宝 | 不支持 | 支持 |
-| 37 | [tongbatokens](<https://www.hvoyai.com/sites/tbtkasia/>) | 98% | 5440 ms | 34 | OpenAI、Anthropic、智谱、DeepSeek、阿里云、Google、MiniMax、月之暗面、小米、xAI | 暂无评分 | 支付宝 | 暂无信息 | 支持 |
-| 38 | [TiGouAPI](<https://www.hvoyai.com/sites/tigouapicom/>) | 90.8% | 5010 ms | 31 | Anthropic、OpenAI、DeepSeek、Google | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
-| 39 | [Moe Api](<https://www.hvoyai.com/sites/moeapicloud/>) | 99.1% | 6670 ms | 44 | Anthropic、OpenAI、阿里云、DeepSeek、Google、月之暗面、智谱、xAI | 4.0（1 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
-| 40 | [Sicoding](<https://www.hvoyai.com/sites/sicodingai/>) | 98.8% | 6190 ms | 42 | OpenAI、Anthropic、Google、DeepSeek、xAI | 暂无评分 | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
-| 41 | [远桥云 API](<https://www.hvoyai.com/sites/yuanqiaoyuncom/>) | 90% | 5320 ms | 52 | OpenAI、Anthropic、阿里云、DeepSeek、月之暗面、智谱、Google、MiniMax、xAI | 暂无评分 | 支付宝 | 暂无信息 | 支持 |
-| 42 | [XycAi\(星道智能\)](<https://www.hvoyai.com/sites/xycaius/>) | 82.9% | 4280 ms | 140 | 阿里云、Google、MiniMax、Anthropic、OpenAI、智谱、ByteDance、科希尔、DeepSeek、米斯特拉尔AI、月之暗面、腾讯、小米、xAI | 5.0（1 条） | 暂无信息 | 不支持 | 支持 |
-| 43 | [Logits Token](<https://www.hvoyai.com/sites/logitstokencom/>) | 99.1% | 6940 ms | 45 | Anthropic、Google、OpenAI、DeepSeek、月之暗面、智谱、xAI | 暂无评分 | 微信、支付宝、对公转账 | 支持 | 支持 |
-| 44 | [Framefly](<https://www.hvoyai.com/sites/frameflycomcn/>) | 99.3% | 3790 ms | 14 | OpenAI | 5.0（1 条） | 微信、支付宝、对公转账 | 不支持 | 支持 |
-| 45 | [codebloom](<https://www.hvoyai.com/sites/codebloomclub/>) | 89.6% | 6080 ms | 66 | Anthropic、OpenAI、阿里云、DeepSeek、Google、MiniMax、月之暗面、阶跃星辰、腾讯、小米、智谱、xAI | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 46 | [LinsuAI](<https://www.hvoyai.com/sites/linsuai/>) | 99.2% | 4250 ms | 76 | DeepSeek、OpenAI、Anthropic、ByteDance、Google、MiniMax、智谱、阿里云、Cursor、月之暗面、腾讯、小米、xAI | 5.0（1 条） | 微信、支付宝 | 支持 | 暂无信息 |
-| 47 | [万维Ai](<https://www.hvoyai.com/sites/wanweiaitop/>) | 84.1% | 5590 ms | 11 | Anthropic | 暂无评分 | 支付宝、对公转账 | 支持 | 支持 |
-| 48 | [智流 FluxLane](<https://www.hvoyai.com/sites/fluxlanecn/>) | 89.1% | 6210 ms | 59 | OpenAI、Anthropic、Google、DeepSeek、月之暗面、xAI、阿里云、MiniMax、腾讯、小米、智谱 | 5.0（1 条） | 微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 49 | [SavorHeart](<https://www.hvoyai.com/sites/savorheartcom/>) | 97% | 6420 ms | 76 | OpenAI、Google、Anthropic、DeepSeek、月之暗面、MiniMax、智谱、阿里云、ByteDance、腾讯、小米、xAI | 暂无评分 | USDT、微信、支付宝 | 支持 | 不支持 |
-| 50 | [云舟AI](<https://www.hvoyai.com/sites/yunzhouapicom/>) | 99.8% | 6140 ms | 9 | Anthropic、DeepSeek、Google、月之暗面、OpenAI | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 51 | [Yomi API](<https://www.hvoyai.com/sites/yomiapicom/>) | 89.5% | 5890 ms | 47 | Anthropic、OpenAI、ByteDance、DeepSeek、Google、MiniMax、月之暗面、智谱、xAI | 暂无评分 | 微信、支付宝、对公转账 | 支持 | 支持 |
-| 52 | [Cooky](<https://www.hvoyai.com/sites/cookyaione/>) | 99.6% | 2940 ms | 14 | Anthropic | 暂无评分 | 微信、支付宝 | 支持 | 暂无信息 |
-| 53 | [VerveRoute](<https://www.hvoyai.com/sites/apimodelfernuk/>) | 100% | 8140 ms | 42 | Google、OpenAI、Anthropic、DeepSeek、月之暗面、智谱、xAI | 5.0（1 条） | 微信、支付宝 | 支持 | 不支持 |
-| 54 | [零号中转站](<https://www.hvoyai.com/sites/rly0com/>) | 84% | 6070 ms | 18 | OpenAI、Anthropic、智谱、DeepSeek、Google、月之暗面、xAI | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
-| 55 | [云维AI](<https://www.hvoyai.com/sites/yuveaicom/>) | 84.1% | 6060 ms | 9 | Anthropic、Google | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 56 | [TokenPilot](<https://www.hvoyai.com/sites/tokenpilotsite/>) | 98.3% | 5530 ms | 41 | Anthropic、OpenAI、DeepSeek、Google、月之暗面、智谱、xAI | 暂无评分 | 微信、支付宝、对公转账 | 不支持 | 支持 |
-| 57 | [北洛API](<https://www.hvoyai.com/sites/beiluoxixyz/>) | 93.8% | 4580 ms | 65 | OpenAI、Anthropic、Google、DeepSeek、月之暗面、智谱、MiniMax、xAI | 5.0（1 条） | 微信、支付宝 | 支持 | 支持 |
-| 58 | [深云DeepClub](<https://www.hvoyai.com/sites/deepclubnet/>) | 83.6% | 6070 ms | 34 | OpenAI、Anthropic、阿里云、ByteDance、DeepSeek、Google、MiniMax、月之暗面、智谱、xAI | 5.0（1 条） | 微信、支付宝 | 支持 | 支持 |
-| 59 | [CODEDUO](<https://www.hvoyai.com/sites/codeduoai/>) | 99.1% | 4080 ms | 47 | Anthropic、Google、月之暗面、OpenAI、智谱、xAI、阿里云、Meta、MiniMax | 暂无评分 | 微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 60 | [RouteMesh](<https://www.hvoyai.com/sites/routemeshai/>) | 98.4% | 3620 ms | 73 | Anthropic、DeepSeek、Google、MiniMax、月之暗面、OpenAI、智谱、xAI | 暂无评分 | USDT、支付宝、信用卡 | 支持 | 不支持 |
-| 61 | [SourcesCode](<https://www.hvoyai.com/sites/sourcesdatacom/>) | 59.5% | 4820 ms | 38 | OpenAI、Anthropic、DeepSeek、Google、月之暗面、xAI | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 62 | [JiuJiu API](<https://www.hvoyai.com/sites/jiujiuapicom/>) | 99.7% | 4880 ms | 58 | OpenAI、Anthropic、Google、阿里云、DeepSeek、月之暗面、智谱、xAI | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 63 | [LAYSO AI](<https://www.hvoyai.com/sites/laysoai/>) | 93.6% | 4900 ms | 71 | Google、OpenAI、Anthropic、DeepSeek、阿里云、MiniMax、月之暗面、智谱、xAI | 暂无评分 | USDT、支付宝、对公转账 | 暂无信息 | 支持 |
-| 64 | [TryAPI](<https://www.hvoyai.com/sites/apitryaigccn/>) | 54.9% | 4560 ms | 39 | OpenAI、Anthropic、月之暗面、智谱、DeepSeek、Meta、xAI、Google、MiniMax、腾讯、萨布夸德拉蒂克 | 5.0（2 条） | 微信、支付宝 | 支持 | 支持 |
-| 65 | [tasksetly](<https://www.hvoyai.com/sites/tasksetlycom/>) | 48.5% | 5360 ms | 11 | OpenAI、Anthropic | 暂无评分 | USDT、微信、支付宝 | 支持 | 支持 |
-| 66 | [OpenLux](<https://www.hvoyai.com/sites/openluxai/>) | 100% | 6810 ms | 130 | OpenAI、Google、DeepSeek、Anthropic、阿里云、智谱、月之暗面、腾讯、MiniMax、xAI、ByteDance、Meta、小米 | 暂无评分 | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
-| 67 | [池中鱼](<https://www.hvoyai.com/sites/poolaichat/>) | 100% | 5320 ms | 39 | OpenAI | 3.8（4 条） | 微信、支付宝 | 支持 | 暂无信息 |
-| 68 | [onepay](<https://www.hvoyai.com/sites/onepayapinet/>) | 47.6% | 5910 ms | 49 | Anthropic、OpenAI、Google、xAI | 暂无评分 | 微信、支付宝、信用卡 | 暂无信息 | 支持 |
-| 69 | [DragonAPI](<https://www.hvoyai.com/sites/newapidragon3apicom/>) | 99.1% | 8520 ms | 72 | OpenAI、Anthropic、阿里云、DeepSeek、Google、MiniMax、月之暗面、智谱、xAI、腾讯、小米 | 5.0（2 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
-| 70 | [超稳](<https://www.hvoyai.com/sites/chaowenxyz/>) | 85.2% | 4800 ms | 15 | OpenAI、Anthropic | 暂无评分 | 支付宝 | 暂无信息 | 支持 |
-| 71 | [大图锤](<https://www.hvoyai.com/sites/datuchuicom/>) | 99.1% | 4700 ms | 14 | OpenAI、Anthropic、Google | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 72 | [猫云API](<https://www.hvoyai.com/sites/apinekocloudvip/>) | 65.6% | 6250 ms | 60 | OpenAI、Anthropic、DeepSeek、Google、智谱、xAI、阿里云、MiniMax、月之暗面 | 5.0（1 条） | 支付宝 | 支持 | 不支持 |
-| 73 | [余时Yushi](<https://www.hvoyai.com/sites/aixyushicom/>) | 60.2% | 5510 ms | 22 | OpenAI、Google、DeepSeek、Anthropic、ByteDance、xAI | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
-| 74 | [Portdan AI](<https://www.hvoyai.com/sites/portdancom/>) | 90.4% | 7310 ms | 12 | OpenAI | 3.7（3 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
-| 75 | [noonoo](<https://www.hvoyai.com/sites/noonooai/>) | 100% | 5590 ms | 25 | Anthropic、OpenAI | 暂无评分 | 信用卡 | 支持 | 支持 |
-| 76 | [悟空API](<https://www.hvoyai.com/sites/xaiwkapicom/>) | 51.5% | 7660 ms | 33 | OpenAI、Anthropic、智谱、DeepSeek、阿里云、Google、月之暗面、xAI | 4.2（9 条） | 微信、支付宝 | 支持 | 支持 |
-| 77 | [GGUUAI](<https://www.hvoyai.com/sites/gguuaicom/>) | 85.5% | 5920 ms | 24 | OpenAI、Anthropic、Google、xAI | 5.0（1 条） | 微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 78 | [StarAiLink](<https://www.hvoyai.com/sites/starlinkaisitecom/>) | 96.1% | 5600 ms | 45 | OpenAI、Anthropic、Google、DeepSeek、MiniMax、月之暗面、ByteDance、智谱、xAI | 暂无评分 | 微信、支付宝 | 暂无信息 | 支持 |
-| 79 | [招财猫AI](<https://www.hvoyai.com/sites/apizhaocaimaoaitop/>) | 89.8% | 5430 ms | 50 | OpenAI、Anthropic、DeepSeek、Google、阿里云、MiniMax、月之暗面、智谱、xAI | 1.0（1 条） | 支付宝 | 支持 | 不支持 |
-| 80 | [ShareLLM](<https://www.hvoyai.com/sites/sharellmnet/>) | 94.4% | 6860 ms | 19 | Anthropic、DeepSeek、Google、月之暗面、OpenAI、智谱、xAI | 5.0（2 条） | 暂无信息 | 支持 | 支持 |
-| 81 | [Apiko AI](<https://www.hvoyai.com/sites/apikotop/>) | 88.4% | 7790 ms | 52 | OpenAI、Anthropic、DeepSeek、阿里云、MiniMax、月之暗面、智谱、ByteDance、Google、腾讯、xAI | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
-| 82 | [AutoRouter](<https://www.hvoyai.com/sites/autorouternet/>) | 94.2% | 6190 ms | 82 | OpenAI、Anthropic、Google、DeepSeek、阿里云、月之暗面、腾讯、小米、智谱、xAI | 暂无评分 | USDT、微信、支付宝 | 支持 | 不支持 |
-| 83 | [OmniaKey](<https://www.hvoyai.com/sites/omniakeycom/>) | 99.7% | 4790 ms | 332 | 阿里云、Anthropic、ByteDance、DeepSeek、Google、Meta、MiniMax、米斯特拉尔AI、月之暗面、OpenAI、腾讯、InclusionAI、萨布夸德拉蒂克、xAI、科希尔、Cursor、阶跃星辰、思考机器、小米、智谱、亚马逊、美团 | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 84 | [探索AI](<https://www.hvoyai.com/sites/nexfarocom/>) | 100% | 5580 ms | 39 | OpenAI、Anthropic、Google、xAI、DeepSeek、月之暗面、智谱 | 暂无评分 | 微信、支付宝、对公转账 | 支持 | 支持 |
-| 85 | [MyToken API](<https://www.hvoyai.com/sites/mytklol/>) | 100% | 3210 ms | 53 | OpenAI、Anthropic、阿里云、DeepSeek、Google、MiniMax、月之暗面、智谱、xAI | 暂无评分 | USDT、微信、支付宝 | 支持 | 支持 |
-| 86 | [UnderSky](<https://www.hvoyai.com/sites/underskyai/>) | 76.2% | 7070 ms | 23 | Google、Anthropic、OpenAI、DeepSeek | 暂无评分 | 微信、支付宝 | 支持 | 不支持 |
-| 87 | [夯炸了AI](<https://www.hvoyai.com/sites/aihangzhalecom/>) | 99.7% | 3360 ms | 42 | OpenAI、Anthropic、DeepSeek、Google、xAI | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
-| 88 | [ShineO](<https://www.hvoyai.com/sites/openapishineoapp/>) | 24.1% | 6680 ms | 22 | OpenAI、Anthropic | 暂无评分 | 支付宝 | 支持 | 暂无信息 |
-| 89 | [CodeKey](<https://www.hvoyai.com/sites/codekeyai/>) | 70.7% | 3860 ms | 48 | Anthropic、OpenAI、Google、DeepSeek、智谱、xAI、月之暗面 | 3.0（1 条） | USDT、微信、支付宝 | 支持 | 支持 |
-| 90 | [智惠API](<https://www.hvoyai.com/sites/apiapi2cncom/>) | 91.6% | 6020 ms | 44 | OpenAI、Anthropic、DeepSeek、Google、MiniMax、月之暗面、智谱、ByteDance、xAI | 5.0（35 条） | USDT、微信、支付宝、信用卡 | 支持 | 不支持 |
-| 91 | [幻灵AI](<https://www.hvoyai.com/sites/apihuanlingicu/>) | 78.5% | 4020 ms | 47 | OpenAI、DeepSeek、阿里云、Anthropic、ByteDance、Google、MiniMax、月之暗面、智谱、xAI | 4.0（1 条） | 暂无信息 | 暂无信息 | 支持 |
-| 92 | [Token-AI](<https://www.hvoyai.com/sites/tkenlol/>) | 98.4% | 5920 ms | 54 | OpenAI、Anthropic、DeepSeek、Google、MiniMax、月之暗面、智谱、阿里云、xAI | 2.6（5 条） | USDT、微信、支付宝、对公转账 | 不支持 | 支持 |
-| 93 | [墨云 API](<https://www.hvoyai.com/sites/myapiaicom/>) | 89.5% | 4660 ms | 73 | OpenAI、Anthropic、Google、xAI、DeepSeek、智谱、阿里云、MiniMax、月之暗面、ByteDance、小米 | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
-| 94 | [CheapAI](<https://www.hvoyai.com/sites/cheapaiplus/>) | 99% | 4980 ms | 64 | Anthropic、OpenAI、DeepSeek、阿里云、MiniMax、月之暗面、智谱、小米、Google、腾讯、xAI | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 95 | [8sToken](<https://www.hvoyai.com/sites/8stokencom/>) | 99.4% | 4620 ms | 71 | Anthropic、OpenAI、Google、xAI、阿里云、DeepSeek、MiniMax、月之暗面、腾讯、小米、智谱 | 4.6（11 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
-| 96 | [LinoRoute](<https://www.hvoyai.com/sites/linoroutecom/>) | 99.6% | 6090 ms | 140 | OpenAI、Google、DeepSeek、阿里云、Anthropic、智谱、月之暗面、腾讯、MiniMax、小米、xAI、ByteDance、Meta | 5.0（1 条） | USDT、微信、支付宝、信用卡 | 支持 | 不支持 |
-| 97 | [银河算力实验室](<https://www.hvoyai.com/sites/inaitop/>) | 100% | 2800 ms | 28 | Anthropic、DeepSeek、Google、OpenAI、智谱、xAI | 5.0（5 条） | 微信、支付宝 | 支持 | 支持 |
-| 98 | [MX-AI](<https://www.hvoyai.com/sites/mxxzzzcom/>) | 99.8% | 4510 ms | 64 | OpenAI、Anthropic、DeepSeek、Google、MiniMax、阿里云、月之暗面、腾讯、小米、智谱、xAI | 暂无评分 | USDT、微信、支付宝 | 支持 | 支持 |
-| 99 | [Token 88](<https://www.hvoyai.com/sites/t8apicom/>) | 99.3% | 6140 ms | 93 | Anthropic、OpenAI、Google、腾讯、阿里云、DeepSeek、月之暗面、智谱、xAI、MiniMax、小米 | 5.0（1 条） | USDT、微信、支付宝、对公转账 | 暂无信息 | 支持 |
-| 100 | [Vilao.ai](<https://www.hvoyai.com/sites/vilaoai/>) | 99.2% | 5380 ms | 69 | OpenAI、Anthropic、DeepSeek、Google、阿里云、Meta、MiniMax、月之暗面、智谱、xAI | 5.0（1 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
-| 101 | [A6api](<https://www.hvoyai.com/sites/a6apiai/>) | 76.1% | 6880 ms | 126 | 阿里云、Anthropic、ByteDance、DeepSeek、Google、Meta、MiniMax、米斯特拉尔AI、月之暗面、OpenAI、Sakana AI、阶跃星辰、腾讯、小米、智谱、亚马逊、美团、xAI | 5.0（4 条） | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
-| 102 | [Helentest](<https://www.hvoyai.com/sites/hvoyaicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 不支持 | 不支持 |
+| 1 | [ToTokens](<https://www.hvoyai.com/sites/totokenscc/>) | 98.6% | 3940 ms | 40 | OpenAI、Anthropic、Google、xAI | 4.3（11 条） | USDT、微信、支付宝、信用卡 | 支持 | 支持 |
+| 2 | [云渡](<https://www.hvoyai.com/sites/yundulol/>) | 100% | 3440 ms | 42 | OpenAI、Anthropic、DeepSeek、Google | 5.0（4 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
+| 3 | [Modelflare](<https://www.hvoyai.com/sites/originmodelflaredev/>) | 98.3% | 5370 ms | 63 | Anthropic、OpenAI、Google、DeepSeek、月之暗面、智谱、xAI、阿里云、ByteDance、MiniMax、小米 | 3.9（48 条） | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 4 | [sidrune](<https://www.hvoyai.com/sites/sidruneai/>) | 99.6% | 5410 ms | 82 | Anthropic、OpenAI、Google、DeepSeek、Meta、月之暗面、智谱、xAI | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
+| 5 | [88API Token聚合平台](<https://www.hvoyai.com/sites/88apinet/>) | 96.1% | 4720 ms | 73 | OpenAI、Anthropic、Google、xAI、阿里云、DeepSeek、月之暗面、智谱、ByteDance、MiniMax、腾讯、小米 | 5.0（3 条） | USDT、支付宝、对公转账、信用卡 | 不支持 | 支持 |
+| 6 | [ToolCode](<https://www.hvoyai.com/sites/toolcodecc/>) | 100% | 3190 ms | 43 | OpenAI、Anthropic、DeepSeek、Google、xAI、Cursor | 5.0（1 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
+| 7 | [灵算](<https://www.hvoyai.com/sites/lingsuansi/>) | 99.9% | 3680 ms | 38 | OpenAI、Anthropic、Google、DeepSeek、MiniMax、月之暗面、智谱、xAI | 4.2（18 条） | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 8 | [Token Link](<https://www.hvoyai.com/sites/tokenlinknet/>) | 99.8% | 4880 ms | 49 | Anthropic、OpenAI、Google、DeepSeek、MiniMax、月之暗面、阶跃星辰、小米、智谱 | 5.0（3 条） | 暂无信息 | 暂无信息 | 暂无信息 |
+| 9 | [灵珑AI](<https://www.hvoyai.com/sites/linlongscom/>) | 99.4% | 3880 ms | 52 | OpenAI、Google、Anthropic、阿里云、DeepSeek、月之暗面、智谱、xAI | 暂无评分 | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 10 | [TokenBay](<https://www.hvoyai.com/sites/tokenbaycom/>) | 100% | 4370 ms | 35 | 阿里云、ByteDance、DeepSeek、MiniMax、月之暗面、智谱 | 暂无评分 | 微信 | 暂无信息 | 支持 |
+| 11 | [速蹬](<https://www.hvoyai.com/sites/sudengcc/>) | 100% | 2960 ms | 29 | OpenAI、Anthropic、DeepSeek、Google、智谱 | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 12 | [icreat](<https://www.hvoyai.com/sites/icreatai/>) | 82.8% | 5160 ms | 63 | 阿里云、Anthropic、ByteDance、DeepSeek、Google、MiniMax、月之暗面、OpenAI、腾讯、小米、智谱、xAI | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 13 | [aiaimark](<https://www.hvoyai.com/sites/aiaimarkcom/>) | 96.5% | 3940 ms | 40 | OpenAI、Anthropic、DeepSeek、Google、MiniMax、月之暗面、智谱、xAI | 5.0（2 条） | USDT、微信、支付宝、信用卡 | 支持 | 不支持 |
+| 14 | [极客API](<https://www.hvoyai.com/sites/aipass123com/>) | 94.8% | 6350 ms | 8 | OpenAI、Anthropic、DeepSeek、Google | 暂无评分 | 微信、支付宝 | 不支持 | 支持 |
+| 15 | [9527code](<https://www.hvoyai.com/sites/9527codefun/>) | 99.2% | 5630 ms | 128 | OpenAI、Anthropic、Google、MiniMax、ByteDance、DeepSeek、月之暗面、阿里云、智谱、xAI | 4.9（61 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
+| 16 | [词易](<https://www.hvoyai.com/sites/chiyicncom/>) | 78.3% | 4680 ms | 50 | OpenAI、Anthropic、Google、DeepSeek、MiniMax、智谱 | 4.4（7 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 17 | [叙鸥API](<https://www.hvoyai.com/sites/apixuocc/>) | 97.1% | 8950 ms | 36 | OpenAI、Anthropic、xAI、DeepSeek、Google、月之暗面、智谱 | 5.0（1 条） | USDT、支付宝 | 暂无信息 | 暂无信息 |
+| 18 | [Top-API](<https://www.hvoyai.com/sites/topapiio/>) | 95.5% | 4790 ms | 41 | Anthropic、OpenAI、Google、xAI、DeepSeek、MiniMax、月之暗面、智谱 | 5.0（3 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 19 | [724codes](<https://www.hvoyai.com/sites/724codescom/>) | 99.2% | 3920 ms | 29 | Anthropic、Google、OpenAI | 3.7（3 条） | 微信、支付宝 | 支持 | 不支持 |
+| 20 | [ZNB.ai](<https://www.hvoyai.com/sites/znbcodecom/>) | 99.7% | 4720 ms | 41 | Anthropic、OpenAI、DeepSeek、Google、MiniMax、月之暗面、智谱、xAI | 5.0（1 条） | USDT、微信、支付宝 | 支持 | 不支持 |
+| 21 | [吉吉不降智AI](<https://www.hvoyai.com/sites/jijicc/>) | 89.5% | 4940 ms | 50 | OpenAI、Anthropic、Google、DeepSeek、MiniMax、月之暗面、智谱、阿里云、xAI | 暂无评分 | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
+| 22 | [Ntoken](<https://www.hvoyai.com/sites/ntokendev/>) | 79% | 7260 ms | 19 | Anthropic、OpenAI、xAI | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
+| 23 | [词元玩家](<https://www.hvoyai.com/sites/tokenplayercn/>) | 100% | 2070 ms | 7 | DeepSeek、MiniMax、月之暗面、智谱 | 暂无评分 | 微信、支付宝、对公转账 | 暂无信息 | 支持 |
+| 24 | [SudoCode](<https://www.hvoyai.com/sites/sudocodechat/>) | 100% | 3360 ms | 27 | Anthropic、OpenAI、DeepSeek | 4.8（9 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
+| 25 | [hao.ai](<https://www.hvoyai.com/sites/haoai/>) | 99.2% | 3850 ms | 26 | Anthropic、OpenAI | 5.0（3 条） | USDT、微信、支付宝、对公转账、信用卡 | 暂无信息 | 支持 |
+| 26 | [ccgo](<https://www.hvoyai.com/sites/ccgoaiclub/>) | 86.6% | 5170 ms | 36 | OpenAI、Anthropic、Google、Cursor、xAI | 5.0（1 条） | 微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 27 | [积木猫](<https://www.hvoyai.com/sites/aibrickcatcom/>) | 98.9% | 3900 ms | 44 | OpenAI、Anthropic、Google、xAI | 暂无评分 | 微信、支付宝、对公转账、信用卡 | 暂无信息 | 支持 |
+| 28 | [V字节](<https://www.hvoyai.com/sites/vbyteai/>) | 100% | 3150 ms | 32 | OpenAI、Anthropic、Google | 暂无评分 | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
+| 29 | [BuyToken](<https://www.hvoyai.com/sites/buytokenus/>) | 92.1% | 6280 ms | 48 | Anthropic、OpenAI、Google、DeepSeek、MiniMax、月之暗面、智谱、xAI | 5.0（1 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 30 | [Moniker](<https://www.hvoyai.com/sites/aimonikertop/>) | 92.7% | 3740 ms | 71 | Anthropic、OpenAI、DeepSeek、智谱、Google、阿里云、月之暗面、MiniMax、xAI | 暂无评分 | 支付宝 | 支持 | 支持 |
+| 31 | [卡扣AI](<https://www.hvoyai.com/sites/kakouaitop/>) | 97.5% | 4570 ms | 10 | OpenAI、Anthropic、DeepSeek | 5.0（1 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 32 | [哈吉米 API](<https://www.hvoyai.com/sites/hajimimen/>) | 94.1% | 6160 ms | 72 | Anthropic、Google、OpenAI、xAI、阿里云、DeepSeek、MiniMax、月之暗面、小米、智谱、腾讯 | 1.0（1 条） | USDT、微信、支付宝 | 支持 | 支持 |
+| 33 | [sudocode.us](<https://www.hvoyai.com/sites/sudocodeus/>) | 98.8% | 5260 ms | 62 | Anthropic、Google、OpenAI、智谱、xAI、DeepSeek、月之暗面、MiniMax | 暂无评分 | 微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 34 | [tongbatokens](<https://www.hvoyai.com/sites/tbtkasia/>) | 99.5% | 4990 ms | 32 | OpenAI、Anthropic、智谱、DeepSeek、月之暗面、阿里云、Google、MiniMax、小米、xAI | 暂无评分 | 支付宝 | 暂无信息 | 支持 |
+| 35 | [小锦鲤ai](<https://www.hvoyai.com/sites/xiaojinlisite/>) | 96.7% | 5950 ms | 21 | OpenAI、DeepSeek、阿里云、MiniMax、月之暗面、智谱 | 暂无评分 | 支付宝 | 暂无信息 | 暂无信息 |
+| 36 | [燃点AI](<https://www.hvoyai.com/sites/airandiancom/>) | 97.8% | 5640 ms | 33 | ByteDance、阿里云、Anthropic、DeepSeek、MiniMax、月之暗面、智谱 | 暂无评分 | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 37 | [云梦](<https://www.hvoyai.com/sites/apiyunmengsale/>) | 98.3% | 5260 ms | 7 | Google、OpenAI | 暂无评分 | 微信、支付宝 | 不支持 | 支持 |
+| 38 | [云维AI](<https://www.hvoyai.com/sites/yuveaicom/>) | 99.6% | 5350 ms | 9 | Anthropic、Google | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 39 | [Moe Api](<https://www.hvoyai.com/sites/moeapicloud/>) | 98.6% | 6230 ms | 44 | Anthropic、OpenAI、阿里云、DeepSeek、Google、月之暗面、智谱、xAI | 4.0（1 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 40 | [GGUUAI](<https://www.hvoyai.com/sites/gguuaicom/>) | 87% | 4880 ms | 24 | OpenAI、Anthropic、Google、xAI | 5.0（1 条） | 微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 41 | [Sicoding](<https://www.hvoyai.com/sites/sicodingai/>) | 100% | 8410 ms | 42 | OpenAI、Anthropic、Google、DeepSeek、xAI | 暂无评分 | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
+| 42 | [TryAPI](<https://www.hvoyai.com/sites/apitryaigccn/>) | 97.7% | 4650 ms | 38 | OpenAI、Anthropic、月之暗面、智谱、DeepSeek、Meta、xAI、Google、MiniMax、腾讯、萨布夸德拉蒂克 | 5.0（2 条） | 微信、支付宝 | 支持 | 支持 |
+| 43 | [DragonAPI](<https://www.hvoyai.com/sites/newapidragon3apicom/>) | 99.6% | 9680 ms | 72 | OpenAI、Anthropic、阿里云、DeepSeek、Google、MiniMax、月之暗面、智谱、xAI、腾讯、小米 | 5.0（2 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 44 | [Logits Token](<https://www.hvoyai.com/sites/logitstokencom/>) | 98.7% | 6850 ms | 45 | Anthropic、Google、OpenAI、DeepSeek、月之暗面、智谱、xAI | 暂无评分 | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 45 | [XycAi\(星道智能\)](<https://www.hvoyai.com/sites/xycaius/>) | 83% | 4090 ms | 140 | 阿里云、Google、MiniMax、Anthropic、OpenAI、智谱、ByteDance、科希尔、DeepSeek、米斯特拉尔AI、月之暗面、腾讯、小米、xAI | 5.0（1 条） | 暂无信息 | 不支持 | 支持 |
+| 46 | [远桥云 API](<https://www.hvoyai.com/sites/yuanqiaoyuncom/>) | 90.4% | 6000 ms | 52 | OpenAI、Anthropic、阿里云、DeepSeek、月之暗面、智谱、Google、MiniMax、xAI | 暂无评分 | 支付宝 | 暂无信息 | 支持 |
+| 47 | [LinsuAI](<https://www.hvoyai.com/sites/linsuai/>) | 99.6% | 3620 ms | 77 | DeepSeek、OpenAI、Anthropic、ByteDance、Google、MiniMax、月之暗面、智谱、阿里云、Cursor、腾讯、小米、xAI | 5.0（1 条） | 微信、支付宝 | 支持 | 暂无信息 |
+| 48 | [万维Ai](<https://www.hvoyai.com/sites/wanweiaitop/>) | 85.5% | 4800 ms | 11 | Anthropic | 暂无评分 | 支付宝、对公转账 | 支持 | 支持 |
+| 49 | [TiGouAPI](<https://www.hvoyai.com/sites/tigouapicom/>) | 87% | 5650 ms | 31 | Anthropic、OpenAI、DeepSeek、Google | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
+| 50 | [云舟AI](<https://www.hvoyai.com/sites/yunzhouapicom/>) | 96.3% | 6270 ms | 9 | Anthropic、DeepSeek、Google、月之暗面、OpenAI | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 51 | [Framefly](<https://www.hvoyai.com/sites/frameflycomcn/>) | 100% | 4070 ms | 14 | OpenAI | 5.0（1 条） | 微信、支付宝、对公转账 | 不支持 | 支持 |
+| 52 | [Yomi API](<https://www.hvoyai.com/sites/yomiapicom/>) | 91.4% | 5230 ms | 47 | Anthropic、OpenAI、ByteDance、DeepSeek、Google、MiniMax、月之暗面、智谱、xAI | 暂无评分 | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 53 | [大图锤](<https://www.hvoyai.com/sites/datuchuicom/>) | 100% | 3970 ms | 14 | OpenAI、Anthropic、Google | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 54 | [悟空API](<https://www.hvoyai.com/sites/xaiwkapicom/>) | 96.5% | 7490 ms | 33 | OpenAI、Anthropic、DeepSeek、阿里云、Google、MiniMax、月之暗面、智谱、xAI | 4.2（9 条） | 微信、支付宝 | 支持 | 支持 |
+| 55 | [北洛API](<https://www.hvoyai.com/sites/beiluoxixyz/>) | 97.9% | 3970 ms | 65 | OpenAI、Anthropic、Google、DeepSeek、月之暗面、智谱、MiniMax、xAI | 5.0（1 条） | 微信、支付宝 | 支持 | 支持 |
+| 56 | [Cooky](<https://www.hvoyai.com/sites/cookyaione/>) | 100% | 2960 ms | 14 | Anthropic | 暂无评分 | 微信、支付宝 | 支持 | 暂无信息 |
+| 57 | [智流 FluxLane](<https://www.hvoyai.com/sites/fluxlanecn/>) | 91.4% | 7560 ms | 59 | OpenAI、Anthropic、Google、DeepSeek、月之暗面、xAI、阿里云、MiniMax、腾讯、小米、智谱 | 5.0（1 条） | 微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 58 | [元启AI · yqiai.ai](<https://www.hvoyai.com/sites/apiyqiaiai/>) | 87.4% | 5860 ms | 45 | Anthropic、智谱、OpenAI、DeepSeek、阿里云、MiniMax、月之暗面、xAI、InclusionAI | 5.0（1 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 59 | [SavorHeart](<https://www.hvoyai.com/sites/savorheartcom/>) | 90.8% | 6650 ms | 76 | OpenAI、Anthropic、DeepSeek、Google、月之暗面、MiniMax、智谱、阿里云、ByteDance、腾讯、小米、xAI | 暂无评分 | USDT、微信、支付宝 | 支持 | 不支持 |
+| 60 | [codebloom](<https://www.hvoyai.com/sites/codebloomclub/>) | 80.2% | 5710 ms | 66 | Anthropic、OpenAI、阿里云、DeepSeek、Google、MiniMax、月之暗面、阶跃星辰、腾讯、小米、智谱、xAI | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 61 | [CODEDUO](<https://www.hvoyai.com/sites/codeduoai/>) | 99.8% | 3770 ms | 48 | Anthropic、Google、月之暗面、OpenAI、智谱、xAI、阿里云、Meta、MiniMax | 暂无评分 | 微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 62 | [LAYSO AI](<https://www.hvoyai.com/sites/laysoai/>) | 99.7% | 4860 ms | 73 | Google、OpenAI、DeepSeek、Anthropic、阿里云、MiniMax、月之暗面、智谱、xAI | 暂无评分 | USDT、支付宝、对公转账 | 暂无信息 | 支持 |
+| 63 | [OpenLux](<https://www.hvoyai.com/sites/openluxai/>) | 99.8% | 5940 ms | 130 | OpenAI、Google、DeepSeek、Anthropic、阿里云、智谱、月之暗面、腾讯、MiniMax、xAI、ByteDance、Meta、小米 | 暂无评分 | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
+| 64 | [RouteMesh](<https://www.hvoyai.com/sites/routemeshai/>) | 99.9% | 3520 ms | 72 | Anthropic、DeepSeek、Google、MiniMax、月之暗面、OpenAI、智谱、xAI | 暂无评分 | USDT、支付宝、信用卡 | 支持 | 不支持 |
+| 65 | [SourcesCode](<https://www.hvoyai.com/sites/sourcesdatacom/>) | 46.1% | 5150 ms | 38 | OpenAI、Anthropic、DeepSeek、Google、月之暗面、xAI | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 66 | [零号中转站](<https://www.hvoyai.com/sites/rly0com/>) | 79.8% | 6230 ms | 18 | OpenAI、Anthropic、智谱、DeepSeek、Google、月之暗面、xAI | 暂无评分 | 微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 67 | [JiuJiu API](<https://www.hvoyai.com/sites/jiujiuapicom/>) | 99% | 5420 ms | 58 | OpenAI、Anthropic、Google、阿里云、DeepSeek、月之暗面、智谱、xAI | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 68 | [池中鱼](<https://www.hvoyai.com/sites/poolaichat/>) | 100% | 5310 ms | 39 | OpenAI | 3.8（4 条） | 微信、支付宝 | 支持 | 暂无信息 |
+| 69 | [猫云API](<https://www.hvoyai.com/sites/apinekocloudvip/>) | 66.1% | 5500 ms | 60 | OpenAI、Anthropic、DeepSeek、Google、智谱、xAI、阿里云、MiniMax、月之暗面 | 5.0（1 条） | 支付宝 | 支持 | 不支持 |
+| 70 | [Portdan AI](<https://www.hvoyai.com/sites/portdancom/>) | 85.3% | 5500 ms | 12 | OpenAI | 3.7（3 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
+| 71 | [StarAiLink](<https://www.hvoyai.com/sites/starlinkaisitecom/>) | 98.1% | 4960 ms | 46 | OpenAI、Anthropic、Google、DeepSeek、MiniMax、月之暗面、ByteDance、智谱、xAI | 暂无评分 | 微信、支付宝 | 暂无信息 | 支持 |
+| 72 | [tasksetly](<https://www.hvoyai.com/sites/tasksetlycom/>) | 66.9% | 7550 ms | 11 | OpenAI、Anthropic | 暂无评分 | USDT、微信、支付宝 | 支持 | 支持 |
+| 73 | [noonoo](<https://www.hvoyai.com/sites/noonooai/>) | 99.6% | 5340 ms | 25 | Anthropic、OpenAI | 暂无评分 | 信用卡 | 支持 | 支持 |
+| 74 | [onepay](<https://www.hvoyai.com/sites/onepayapinet/>) | 47.1% | 10720 ms | 49 | Anthropic、OpenAI、Google、xAI | 暂无评分 | 微信、支付宝、信用卡 | 暂无信息 | 支持 |
+| 75 | [UnderSky](<https://www.hvoyai.com/sites/underskyai/>) | 100% | 8120 ms | 23 | Google、Anthropic、OpenAI、DeepSeek | 暂无评分 | 微信、支付宝 | 支持 | 不支持 |
+| 76 | [超稳](<https://www.hvoyai.com/sites/chaowenxyz/>) | 85.1% | 5600 ms | 15 | OpenAI、Anthropic | 暂无评分 | 支付宝 | 暂无信息 | 支持 |
+| 77 | [TokenPilot](<https://www.hvoyai.com/sites/tokenpilotsite/>) | 97.3% | 4890 ms | 41 | Anthropic、OpenAI、DeepSeek、Google、月之暗面、智谱、xAI | 暂无评分 | 微信、支付宝、对公转账 | 不支持 | 支持 |
+| 78 | [余时Yushi](<https://www.hvoyai.com/sites/aixyushicom/>) | 60.7% | 6500 ms | 22 | OpenAI、Google、DeepSeek、Anthropic、ByteDance、xAI | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
+| 79 | [VerveRoute](<https://www.hvoyai.com/sites/apimodelfernuk/>) | 97.3% | 7520 ms | 42 | Google、OpenAI、Anthropic、DeepSeek、月之暗面、智谱、xAI | 5.0（1 条） | 微信、支付宝 | 支持 | 不支持 |
+| 80 | [探索AI](<https://www.hvoyai.com/sites/nexfarocom/>) | 99% | 5090 ms | 39 | OpenAI、Anthropic、Google、xAI、DeepSeek、月之暗面、智谱 | 暂无评分 | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 81 | [Apiko AI](<https://www.hvoyai.com/sites/apikotop/>) | 79.3% | 6160 ms | 55 | OpenAI、DeepSeek、Anthropic、MiniMax、阿里云、Google、月之暗面、智谱、xAI、ByteDance、腾讯 | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
+| 82 | [ShareLLM](<https://www.hvoyai.com/sites/sharellmnet/>) | 93.5% | 8980 ms | 19 | Anthropic、DeepSeek、Google、月之暗面、OpenAI、智谱、xAI | 5.0（2 条） | 暂无信息 | 支持 | 支持 |
+| 83 | [招财猫AI](<https://www.hvoyai.com/sites/apizhaocaimaoaitop/>) | 87% | 6640 ms | 50 | OpenAI、Anthropic、DeepSeek、Google、阿里云、MiniMax、月之暗面、智谱、xAI | 1.0（1 条） | 支付宝 | 支持 | 不支持 |
+| 84 | [AutoRouter](<https://www.hvoyai.com/sites/autorouternet/>) | 91.4% | 6380 ms | 79 | OpenAI、Anthropic、Google、DeepSeek、阿里云、MiniMax、月之暗面、小米、智谱、xAI | 暂无评分 | USDT、微信、支付宝 | 支持 | 不支持 |
+| 85 | [CodeKey](<https://www.hvoyai.com/sites/codekeyai/>) | 66.7% | 3690 ms | 48 | Anthropic、OpenAI、Google、DeepSeek、智谱、xAI、月之暗面 | 3.0（1 条） | USDT、微信、支付宝 | 支持 | 支持 |
+| 86 | [OmniaKey](<https://www.hvoyai.com/sites/omniakeycom/>) | 99.4% | 4550 ms | 332 | 阿里云、Anthropic、ByteDance、DeepSeek、Google、Meta、MiniMax、米斯特拉尔AI、月之暗面、OpenAI、腾讯、InclusionAI、萨布夸德拉蒂克、xAI、科希尔、Cursor、阶跃星辰、思考机器、小米、智谱、亚马逊、美团 | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 87 | [AIpipe](<https://www.hvoyai.com/sites/aipipepro/>) | 57.9% | 7000 ms | 36 | Anthropic、DeepSeek、OpenAI、xAI | 5.0（1 条） | USDT、支付宝 | 支持 | 支持 |
+| 88 | [智惠API](<https://www.hvoyai.com/sites/apiapi2cncom/>) | 92.3% | 5990 ms | 45 | OpenAI、Anthropic、DeepSeek、Google、MiniMax、月之暗面、智谱、ByteDance、xAI | 5.0（35 条） | USDT、微信、支付宝、信用卡 | 支持 | 不支持 |
+| 89 | [ShineO](<https://www.hvoyai.com/sites/openapishineoapp/>) | 22.2% | 11490 ms | 29 | Anthropic、OpenAI、Google | 暂无评分 | 支付宝 | 支持 | 暂无信息 |
+| 90 | [幻灵AI](<https://www.hvoyai.com/sites/apihuanlingicu/>) | 81.8% | 4030 ms | 39 | OpenAI、DeepSeek、阿里云、Anthropic、ByteDance、Google、MiniMax、月之暗面、智谱、xAI | 4.0（1 条） | 暂无信息 | 暂无信息 | 支持 |
+| 91 | [Token-AI](<https://www.hvoyai.com/sites/tkenlol/>) | 99.4% | 5070 ms | 54 | OpenAI、Anthropic、DeepSeek、Google、MiniMax、月之暗面、智谱、阿里云、xAI | 2.6（5 条） | USDT、微信、支付宝、对公转账 | 不支持 | 支持 |
+| 92 | [墨云 API](<https://www.hvoyai.com/sites/myapiaicom/>) | 89.2% | 5670 ms | 73 | OpenAI、Anthropic、Google、xAI、DeepSeek、智谱、阿里云、MiniMax、月之暗面、ByteDance、小米 | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
+| 93 | [CheapAI](<https://www.hvoyai.com/sites/cheapaiplus/>) | 84.9% | 5090 ms | 64 | Anthropic、OpenAI、DeepSeek、阿里云、MiniMax、月之暗面、智谱、小米、Google、腾讯、xAI | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 94 | [LinoRoute](<https://www.hvoyai.com/sites/linoroutecom/>) | 100% | 5670 ms | 140 | OpenAI、Google、DeepSeek、阿里云、Anthropic、智谱、月之暗面、腾讯、MiniMax、小米、xAI、ByteDance、Meta | 5.0（1 条） | USDT、微信、支付宝、信用卡 | 支持 | 不支持 |
+| 95 | [银河算力实验室](<https://www.hvoyai.com/sites/inaitop/>) | 100% | 2820 ms | 28 | Anthropic、DeepSeek、Google、OpenAI、智谱、xAI | 5.0（5 条） | 微信、支付宝 | 支持 | 支持 |
+| 96 | [8sToken](<https://www.hvoyai.com/sites/8stokencom/>) | 93.5% | 4720 ms | 71 | Anthropic、OpenAI、Google、xAI、阿里云、DeepSeek、MiniMax、月之暗面、腾讯、小米、智谱 | 4.6（11 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
+| 97 | [Token 88](<https://www.hvoyai.com/sites/t8apicom/>) | 99.1% | 6090 ms | 102 | Anthropic、OpenAI、Google、腾讯、阿里云、DeepSeek、月之暗面、小米、智谱、xAI、MiniMax | 5.0（1 条） | USDT、微信、支付宝、对公转账 | 暂无信息 | 支持 |
+| 98 | [MX-AI](<https://www.hvoyai.com/sites/mxxzzzcom/>) | 99.1% | 4270 ms | 64 | OpenAI、Anthropic、DeepSeek、Google、MiniMax、阿里云、月之暗面、腾讯、小米、智谱、xAI | 暂无评分 | USDT、微信、支付宝 | 支持 | 支持 |
+| 99 | [Vilao.ai](<https://www.hvoyai.com/sites/vilaoai/>) | 99.6% | 5750 ms | 70 | OpenAI、Anthropic、DeepSeek、Google、阿里云、MiniMax、月之暗面、智谱、xAI | 5.0（1 条） | USDT、微信、支付宝、对公转账 | 支持 | 支持 |
+| 100 | [A6api](<https://www.hvoyai.com/sites/a6apiai/>) | 75.7% | 7190 ms | 127 | 阿里云、Anthropic、ByteDance、DeepSeek、Google、Meta、MiniMax、米斯特拉尔AI、月之暗面、OpenAI、Sakana AI、阶跃星辰、腾讯、小米、智谱、亚马逊、美团、xAI | 5.0（4 条） | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
+| 101 | [Helentest](<https://www.hvoyai.com/sites/hvoyaicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 不支持 | 不支持 |
+| 102 | [夯炸了AI](<https://www.hvoyai.com/sites/aihangzhalecom/>) | 15.1% | 3831 ms | 42 | 暂无信息 | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
 | 103 | [Toknex](<https://www.hvoyai.com/sites/toknexme/>) | 0% | -- | 24 | 暂无信息 | 5.0（4 条） | 微信、支付宝、信用卡 | 支持 | 支持 |
 | 104 | [tallius.ai](<https://www.hvoyai.com/sites/apitalliusai/>) | 0% | -- | 13 | 暂无信息 | 5.0（1 条） | 对公转账、信用卡 | 支持 | 支持 |
 | 105 | [DragToken](<https://www.hvoyai.com/sites/dragtokenscom/>) | 0% | -- | 35 | 暂无信息 | 5.0（48 条） | 微信、支付宝、对公转账 | 暂无信息 | 暂无信息 |
 | 106 | [DuiAPI](<https://www.hvoyai.com/sites/duiapicom/>) | -- | -- | 0 | 暂无信息 | 4.6（14 条） | 微信、支付宝 | 支持 | 暂无信息 |
 | 107 | [Keda8AI](<https://www.hvoyai.com/sites/keda8ai/>) | 0% | -- | 35 | 暂无信息 | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 支持 | 支持 |
 | 108 | [超稳AI中转站](<https://www.hvoyai.com/sites/chaowenasia/>) | 0% | -- | 47 | 暂无信息 | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
-| 109 | [AIpipe](<https://www.hvoyai.com/sites/aipipepro/>) | 82% | 6046 ms | 36 | 暂无信息 | 5.0（1 条） | USDT、支付宝 | 支持 | 支持 |
-| 110 | [智桥API](<https://www.hvoyai.com/sites/zhiqiaoai/>) | 0% | -- | 20 | 暂无信息 | 暂无评分 | 支付宝、对公转账 | 暂无信息 | 支持 |
-| 111 | [Ainestracloud](<https://www.hvoyai.com/sites/apiainestracloudcom/>) | 55.5% | 5901 ms | 68 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 112 | [云兔Token](<https://www.hvoyai.com/sites/yuntuflowcom/>) | 0% | -- | 32 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 113 | [元启AI · yqiai.ai](<https://www.hvoyai.com/sites/apiyqiaiai/>) | 70.5% | 4261 ms | 45 | 暂无信息 | 5.0（1 条） | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 109 | [智桥API](<https://www.hvoyai.com/sites/zhiqiaoai/>) | 0% | -- | 20 | 暂无信息 | 暂无评分 | 支付宝、对公转账 | 暂无信息 | 支持 |
+| 110 | [MyToken API](<https://www.hvoyai.com/sites/mytklol/>) | 92.2% | 3094 ms | 50 | 暂无信息 | 暂无评分 | USDT、微信、支付宝 | 支持 | 支持 |
+| 111 | [云兔Token](<https://www.hvoyai.com/sites/yuntuflowcom/>) | 0% | -- | 32 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 112 | [深云DeepClub](<https://www.hvoyai.com/sites/deepclubnet/>) | 20.6% | 5666 ms | 34 | 暂无信息 | 5.0（1 条） | 微信、支付宝 | 支持 | 支持 |
+| 113 | [LX AI](<https://www.hvoyai.com/sites/lxaixiangorg/>) | 83% | 5607 ms | 12 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
 | 114 | [4Sapi](<https://www.hvoyai.com/sites/4sapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
 | 115 | [Agent Router](<https://www.hvoyai.com/sites/agentrouterorg/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
 | 116 | [AI Chat](<https://www.hvoyai.com/sites/chatekticc/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
@@ -1135,70 +1135,72 @@
 | 1078 | [yoyoapi](<https://www.hvoyai.com/sites/yoyoapitop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
 | 1079 | [memeapi](<https://www.hvoyai.com/sites/memeapitop/>) | -- | -- | 0 | 暂无信息 | 5.0（1 条） | 微信、支付宝 | 支持 | 暂无信息 |
 | 1080 | [GPTZZZ](<https://www.hvoyai.com/sites/gptzzzai/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1081 | [ZSApi](<https://www.hvoyai.com/sites/zellioncccd/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1082 | [星辰AI](<https://www.hvoyai.com/sites/astraastrgatenet/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 支付宝 | 支持 | 不支持 |
-| 1083 | [AuraLink](<https://www.hvoyai.com/sites/auralinktop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1084 | [Zhuan.xyz](<https://www.hvoyai.com/sites/zhuanxyz/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | USDT、微信、支付宝、信用卡 | 支持 | 支持 |
-| 1085 | [猪咪API](<https://www.hvoyai.com/sites/apifourthvalleynet/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1086 | [CryingAPI](<https://www.hvoyai.com/sites/apicryingtop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1087 | [可续AI](<https://www.hvoyai.com/sites/apikexutcn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1088 | [生图小站](<https://www.hvoyai.com/sites/llmlyzmxyz/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1089 | [旅人API](<https://www.hvoyai.com/sites/aiyueyuelovexyz/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1090 | [DaiApi](<https://www.hvoyai.com/sites/daiapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1091 | [小fuli API](<https://www.hvoyai.com/sites/xiaofulilove/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1092 | [简单api](<https://www.hvoyai.com/sites/jiandanapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1093 | [Laob](<https://www.hvoyai.com/sites/apilaobtop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1094 | [Ideastead](<https://www.hvoyai.com/sites/ideasteadcom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1095 | [Tokex](<https://www.hvoyai.com/sites/tokexvip/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝、信用卡 | 暂无信息 | 暂无信息 |
-| 1096 | [WoWaiai](<https://www.hvoyai.com/sites/wowaiaicom/>) | -- | -- | 0 | 暂无信息 | 5.0（1 条） | 支付宝 | 不支持 | 暂无信息 |
-| 1097 | [AI 智联](<https://www.hvoyai.com/sites/apibottop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1098 | [管饱](<https://www.hvoyai.com/sites/directapicn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1099 | [CDA](<https://www.hvoyai.com/sites/apicheapdirectapiasia/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1100 | [开桥](<https://www.hvoyai.com/sites/openqiaocom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1101 | [CongratuFuckinglations AI](<https://www.hvoyai.com/sites/apicomumtop/>) | -- | -- | 0 | 暂无信息 | 5.0（1 条） | 支付宝、对公转账 | 支持 | 支持 |
-| 1102 | [LuMingAPI](<https://www.hvoyai.com/sites/lmyanyucom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝 | 支持 | 暂无信息 |
-| 1103 | [WeiPang](<https://www.hvoyai.com/sites/weipangaicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1104 | [一路API](<https://www.hvoyai.com/sites/yiluapitop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1105 | [initcveAPI](<https://www.hvoyai.com/sites/initcvecn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1106 | [梦幻AI](<https://www.hvoyai.com/sites/menghuansi/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1107 | [LynShen](<https://www.hvoyai.com/sites/lynshenorg/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1108 | [Aowu AI API中转](<https://www.hvoyai.com/sites/aowuaimoe/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 支付宝 | 暂无信息 | 不支持 |
-| 1109 | [Omni AI](<https://www.hvoyai.com/sites/apiomniproxycn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1110 | [RamoFio](<https://www.hvoyai.com/sites/ramofiocom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1111 | [小丁AI](<https://www.hvoyai.com/sites/xdcntop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1112 | [新生万物](<https://www.hvoyai.com/sites/apisxwanwucn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1113 | [VANKIT API](<https://www.hvoyai.com/sites/subvankittop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1114 | [ByteBridge](<https://www.hvoyai.com/sites/bytebridgeapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 暂无信息 | 支持 |
-| 1115 | [LiteHub API](<https://www.hvoyai.com/sites/litehubcc/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1116 | [SoulRouter](<https://www.hvoyai.com/sites/soulroutercc/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 支付宝 | 支持 | 不支持 |
-| 1117 | [星流](<https://www.hvoyai.com/sites/aimuseczxyz/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1118 | [NexAPI](<https://www.hvoyai.com/sites/nexopenchatnbqzzio/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝 | 不支持 | 暂无信息 |
-| 1119 | [TokenWorks](<https://www.hvoyai.com/sites/tokenworksdev/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1120 | [洞天api](<https://www.hvoyai.com/sites/apixiaopanxyz/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 支付宝 | 支持 | 支持 |
-| 1121 | [AiProxy](<https://www.hvoyai.com/sites/aiproxycodecom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | USDT、微信、支付宝 | 支持 | 支持 |
-| 1122 | [77code](<https://www.hvoyai.com/sites/77codecn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 支持 | 暂无信息 |
-| 1123 | [词元1688](<https://www.hvoyai.com/sites/ciyuan1688ai/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝、对公转账 | 支持 | 支持 |
-| 1124 | [711EV API](<https://www.hvoyai.com/sites/ai711evcom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | USDT、支付宝 | 支持 | 支持 |
-| 1125 | [零度路由](<https://www.hvoyai.com/sites/zroutecc/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1126 | [nioz](<https://www.hvoyai.com/sites/us2niozcn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1127 | [Aipuer-API](<https://www.hvoyai.com/sites/aipuerapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1128 | [HCAI](<https://www.hvoyai.com/sites/apihctopupcom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1129 | [梦里三千秋的小站](<https://www.hvoyai.com/sites/aimlsqqxyz/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1130 | [灵码Hiddencode](<https://www.hvoyai.com/sites/apihiddencodetop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1131 | [问耘AI](<https://www.hvoyai.com/sites/apiwenyunaitop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝 | 支持 | 暂无信息 |
-| 1132 | [草莓 API \(Caomei API\)](<https://www.hvoyai.com/sites/caomeiapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1133 | [白鲸 AI](<https://www.hvoyai.com/sites/whitewhalechat/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1134 | [API Harbor](<https://www.hvoyai.com/sites/apiharborapp/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1135 | [HarborAPI](<https://www.hvoyai.com/sites/harborapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1136 | [24HAPI](<https://www.hvoyai.com/sites/24hapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1137 | [ThinkWeft](<https://www.hvoyai.com/sites/thinkweftcom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1138 | [Tokence API](<https://www.hvoyai.com/sites/aitokenceco/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
-| 1139 | [Prism Dock](<https://www.hvoyai.com/sites/shenqivipcom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
-| 1140 | [Geemi](<https://www.hvoyai.com/sites/geemiai/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝 | 暂无信息 | 暂无信息 |
-| 1141 | [LX AI](<https://www.hvoyai.com/sites/lxaixiangorg/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1081 | [Ainestracloud](<https://www.hvoyai.com/sites/apiainestracloudcom/>) | 0% | -- | 67 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1082 | [ZSApi](<https://www.hvoyai.com/sites/zellioncccd/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1083 | [星辰AI](<https://www.hvoyai.com/sites/astraastrgatenet/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 支付宝 | 支持 | 不支持 |
+| 1084 | [AuraLink](<https://www.hvoyai.com/sites/auralinktop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1085 | [Zhuan.xyz](<https://www.hvoyai.com/sites/zhuanxyz/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | USDT、微信、支付宝、信用卡 | 支持 | 支持 |
+| 1086 | [猪咪API](<https://www.hvoyai.com/sites/apifourthvalleynet/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1087 | [CryingAPI](<https://www.hvoyai.com/sites/apicryingtop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1088 | [可续AI](<https://www.hvoyai.com/sites/apikexutcn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1089 | [生图小站](<https://www.hvoyai.com/sites/llmlyzmxyz/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1090 | [旅人API](<https://www.hvoyai.com/sites/aiyueyuelovexyz/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1091 | [DaiApi](<https://www.hvoyai.com/sites/daiapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1092 | [小fuli API](<https://www.hvoyai.com/sites/xiaofulilove/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1093 | [简单api](<https://www.hvoyai.com/sites/jiandanapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1094 | [Laob](<https://www.hvoyai.com/sites/apilaobtop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1095 | [Ideastead](<https://www.hvoyai.com/sites/ideasteadcom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1096 | [Tokex](<https://www.hvoyai.com/sites/tokexvip/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝、信用卡 | 暂无信息 | 暂无信息 |
+| 1097 | [WoWaiai](<https://www.hvoyai.com/sites/wowaiaicom/>) | -- | -- | 0 | 暂无信息 | 5.0（1 条） | 支付宝 | 不支持 | 暂无信息 |
+| 1098 | [AI 智联](<https://www.hvoyai.com/sites/apibottop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1099 | [管饱](<https://www.hvoyai.com/sites/directapicn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1100 | [CDA](<https://www.hvoyai.com/sites/apicheapdirectapiasia/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1101 | [开桥](<https://www.hvoyai.com/sites/openqiaocom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1102 | [CongratuFuckinglations AI](<https://www.hvoyai.com/sites/apicomumtop/>) | -- | -- | 0 | 暂无信息 | 5.0（1 条） | 支付宝、对公转账 | 支持 | 支持 |
+| 1103 | [LuMingAPI](<https://www.hvoyai.com/sites/lmyanyucom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝 | 支持 | 暂无信息 |
+| 1104 | [WeiPang](<https://www.hvoyai.com/sites/weipangaicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1105 | [一路API](<https://www.hvoyai.com/sites/yiluapitop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1106 | [initcveAPI](<https://www.hvoyai.com/sites/initcvecn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1107 | [梦幻AI](<https://www.hvoyai.com/sites/menghuansi/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1108 | [LynShen](<https://www.hvoyai.com/sites/lynshenorg/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1109 | [Aowu AI API中转](<https://www.hvoyai.com/sites/aowuaimoe/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 支付宝 | 暂无信息 | 不支持 |
+| 1110 | [Omni AI](<https://www.hvoyai.com/sites/apiomniproxycn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1111 | [RamoFio](<https://www.hvoyai.com/sites/ramofiocom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1112 | [小丁AI](<https://www.hvoyai.com/sites/xdcntop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1113 | [新生万物](<https://www.hvoyai.com/sites/apisxwanwucn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1114 | [VANKIT API](<https://www.hvoyai.com/sites/subvankittop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1115 | [ByteBridge](<https://www.hvoyai.com/sites/bytebridgeapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | USDT、微信、支付宝、对公转账、信用卡 | 暂无信息 | 支持 |
+| 1116 | [LiteHub API](<https://www.hvoyai.com/sites/litehubcc/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1117 | [SoulRouter](<https://www.hvoyai.com/sites/soulroutercc/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 支付宝 | 支持 | 不支持 |
+| 1118 | [星流](<https://www.hvoyai.com/sites/aimuseczxyz/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1119 | [NexAPI](<https://www.hvoyai.com/sites/nexopenchatnbqzzio/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝 | 不支持 | 暂无信息 |
+| 1120 | [TokenWorks](<https://www.hvoyai.com/sites/tokenworksdev/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1121 | [洞天api](<https://www.hvoyai.com/sites/apixiaopanxyz/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 支付宝 | 支持 | 支持 |
+| 1122 | [AiProxy](<https://www.hvoyai.com/sites/aiproxycodecom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | USDT、微信、支付宝 | 支持 | 支持 |
+| 1123 | [77code](<https://www.hvoyai.com/sites/77codecn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 支持 | 暂无信息 |
+| 1124 | [词元1688](<https://www.hvoyai.com/sites/ciyuan1688ai/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 1125 | [711EV API](<https://www.hvoyai.com/sites/ai711evcom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | USDT、支付宝 | 支持 | 支持 |
+| 1126 | [零度路由](<https://www.hvoyai.com/sites/zroutecc/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1127 | [nioz](<https://www.hvoyai.com/sites/us2niozcn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1128 | [Aipuer-API](<https://www.hvoyai.com/sites/aipuerapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1129 | [HCAI](<https://www.hvoyai.com/sites/apihctopupcom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1130 | [梦里三千秋的小站](<https://www.hvoyai.com/sites/aimlsqqxyz/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1131 | [灵码Hiddencode](<https://www.hvoyai.com/sites/apihiddencodetop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1132 | [问耘AI](<https://www.hvoyai.com/sites/apiwenyunaitop/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝 | 支持 | 暂无信息 |
+| 1133 | [草莓 API \(Caomei API\)](<https://www.hvoyai.com/sites/caomeiapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1134 | [白鲸 AI](<https://www.hvoyai.com/sites/whitewhalechat/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1135 | [API Harbor](<https://www.hvoyai.com/sites/apiharborapp/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1136 | [HarborAPI](<https://www.hvoyai.com/sites/harborapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1137 | [24HAPI](<https://www.hvoyai.com/sites/24hapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | USDT、支付宝、对公转账 | 暂无信息 | 暂无信息 |
+| 1138 | [ThinkWeft](<https://www.hvoyai.com/sites/thinkweftcom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1139 | [Tokence API](<https://www.hvoyai.com/sites/aitokenceco/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1140 | [Prism Dock](<https://www.hvoyai.com/sites/shenqivipcom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝 | 支持 | 支持 |
+| 1141 | [Geemi](<https://www.hvoyai.com/sites/geemiai/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝 | 暂无信息 | 暂无信息 |
 | 1142 | [不烧心api](<https://www.hvoyai.com/sites/shaoxinapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
 | 1143 | [TotoCode](<https://www.hvoyai.com/sites/totoapicc/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
 | 1144 | [CDKAPI](<https://www.hvoyai.com/sites/cdkapicom/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 微信、支付宝、对公转账 | 支持 | 支持 |
+| 1145 | [1KEY](<https://www.hvoyai.com/sites/1keywork/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | 暂无信息 | 暂无信息 | 暂无信息 |
+| 1146 | [恶小梦API](<https://www.hvoyai.com/sites/apichixiaotaocn/>) | -- | -- | 0 | 暂无信息 | 暂无评分 | USDT、微信、支付宝 | 支持 | 不支持 |
 
 > 排名和数据仅供参考。正式使用前请先小额充值并自行测试，不要在任何中转站长期存放大额余额。
 <!-- HVOY_RANKING_END -->
