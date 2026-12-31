@@ -61,7 +61,7 @@ function renderSite(site) {
         <span class="rank-badge${rankClass}">${site.rank}</span>
       </td>
       <td class="site-cell" data-label="站点">
-        <a class="site-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">
+        <a class="site-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer nofollow">
           <span class="site-avatar">${escapeHtml(initial)}</span>
           <span class="site-info">
             <span class="site-name">

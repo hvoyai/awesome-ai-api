@@ -29,6 +29,24 @@ test("public output escapes text, omits private fields, and replaces rather than
   assert.deepEqual(render(data, result.html, result.readme), result);
 });
 
+test("published and regenerated hvoyai links are nofollow and retain new-tab protections", () => {
+  for (const page of [html, render(data, html, readme).html]) {
+    const links = new Set();
+    for (const [tag, href] of page.matchAll(/<a\b[^>]*\shref=["']([^"']+)["'][^>]*>/gi)) {
+      const url = new URL(href, "https://example.org/");
+      if (url.hostname !== "www.hvoyai.com") continue;
+      links.add(url.pathname);
+      const rel = tag.match(/\srel=["']([^"']*)["']/i)?.[1].toLowerCase().split(/\s+/) ?? [];
+      assert.ok(rel.includes("nofollow"), tag);
+      if (tag.includes('class="site-link"')) {
+        assert.ok(rel.includes("noopener") && rel.includes("noreferrer"), tag);
+      }
+    }
+    assert.ok(links.has("/"));
+    assert.ok([...links].some((path) => path.startsWith("/sites/")));
+  }
+});
+
 test("invalid snapshots and changed templates fail closed", () => {
   for (const override of [{ url: "javascript:alert(1)" }, { url: site.url + "?token=secret" },
     { models: [{}] }, { rank: "1" }, { modelCount: "<img>" }]) {
