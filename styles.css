@@ -695,6 +695,79 @@ tbody tr:hover {
   margin: 6px 0 14px;
 }
 
+.model-nav,
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  font-size: 14px;
+}
+
+.model-nav {
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--line-light);
+}
+
+.pagination {
+  justify-content: center;
+  margin-top: 20px;
+  color: var(--muted);
+}
+
+.model-nav a,
+.pagination a,
+.pagination button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  border: 0;
+  border-radius: 4px;
+  padding: 0 12px;
+  background: transparent;
+  color: var(--green-dark);
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 160ms ease;
+}
+
+.model-nav a:is(:hover, :focus-visible, [aria-current]),
+.pagination :is(a, button):is(:hover, :focus-visible) {
+  background: var(--green-soft);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.topic h1 {
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.topic h2 {
+  margin: 36px 0 12px;
+  font-size: 22px;
+}
+
+.topic p,
+.topic ol {
+  max-width: 48em;
+  line-height: 1.85;
+}
+
+.topic ol {
+  padding-left: 1.5em;
+}
+
+.topic li + li {
+  margin-top: 12px;
+}
+
+.topic a:not(.site-link) {
+  color: var(--green-dark);
+}
+
 .data-note {
   margin: 12px 0 0;
   color: var(--muted);

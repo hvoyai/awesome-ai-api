@@ -1,4 +1,4 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, unlink, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import { render } from "./render.mjs";
 
@@ -30,12 +30,29 @@ export async function download(key, request = fetch) {
   }
 }
 
-export async function build(data) {
-  const page = new URL("../index.html", import.meta.url);
-  const guide = new URL("../README.md", import.meta.url);
-  const { html, readme } = render(data, await readFile(page, "utf8"), await readFile(guide, "utf8"));
+export async function build(data, root = new URL("../", import.meta.url)) {
+  const page = new URL("index.html", root);
+  const guide = new URL("README.md", root);
+  const { html, readme, docs, sitemap } = render(data, await readFile(page, "utf8"), await readFile(guide, "utf8"));
+  for (const [path, content] of Object.entries(docs)) {
+    const file = new URL(path, root);
+    await mkdir(new URL(".", file), { recursive: true });
+    await writeFile(file, content);
+  }
+  await writeFile(new URL("sitemap.xml", root), sitemap);
   await writeFile(page, html);
   await writeFile(guide, readme);
+  // Remove only generated numbered files when a newer ranking has fewer entries.
+  const pages = new URL("page/", root);
+  await mkdir(pages, { recursive: true });
+  for (const entry of await readdir(pages, { withFileTypes: true })) {
+    const path = `page/${entry.name}/index.html`;
+    if (entry.isDirectory() && /^\d+$/.test(entry.name) && !docs[path]) {
+      await unlink(new URL(path, root)).catch(error => {
+        if (error.code !== "ENOENT") throw error;
+      });
+    }
+  }
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

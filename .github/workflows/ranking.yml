@@ -16,6 +16,8 @@ jobs:
   build:
     if: github.repository == 'hvoyai/awesome-ai-api' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    outputs:
+      notify: ${{ steps.changes.outputs.notify }}
     permissions:
       contents: write
     steps:
@@ -35,10 +37,22 @@ jobs:
         env:
           EXPORT_DATA_API_KEY: ${{ secrets.EXPORT_DATA_API_KEY }}
         run: node scripts/build.mjs
-      - name: Update only the two public documents
-        if: github.event_name != 'push'
+      - name: Validate generated pages and update public documents
+        id: changes
         run: |
-          git add -- index.html README.md
+          node --test scripts/build.test.mjs
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            echo 'notify=true' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git add -- index.html README.md sitemap.xml claude/index.html gpt/index.html gemini/index.html deepseek/index.html codex/index.html
+          git add -u -- ':(glob)page/*/index.html'
+          for doc in page/*/index.html; do
+            if [[ -f "$doc" ]]; then git add -- "$doc"; fi
+          done
+          if ! git diff --cached --quiet -- sitemap.xml; then
+            echo 'notify=true' >> "$GITHUB_OUTPUT"
+          fi
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -48,7 +62,10 @@ jobs:
       - name: Package only public website files
         run: |
           mkdir _site
-          cp index.html styles.css app.js .nojekyll BingSiteAuth.xml googleb307ab03ab45c4a5.html _site/
+          cp index.html styles.css app.js .nojekyll BingSiteAuth.xml googleb307ab03ab45c4a5.html sitemap.xml indexnow.txt _site/
+          for doc in claude/index.html gpt/index.html gemini/index.html deepseek/index.html codex/index.html page/*/index.html; do
+            if [[ -f "$doc" ]]; then mkdir -p "_site/${doc%/*}"; cp "$doc" "_site/$doc"; fi
+          done
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
@@ -65,3 +82,20 @@ jobs:
     steps:
       - id: pages
         uses: actions/deploy-pages@v5
+
+  indexnow:
+    needs: [build, deploy]
+    if: needs.build.outputs.notify == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Verify public key and notify IndexNow after deployment
+        run: node scripts/indexnow.mjs
